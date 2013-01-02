@@ -1,1 +1,0 @@
-Welcome to the tizonia-openmax-il wiki!
