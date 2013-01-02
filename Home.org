@@ -1,4 +1,5 @@
-
+#+AUTHOR:    Juan A. Rubio
+#+EMAIL:     juan.rubio@aratelia.com
 
 Tizonia is an experimental implementation of the OpenMAX IL 1.2 provisional specification from The Khronos Group.
 
