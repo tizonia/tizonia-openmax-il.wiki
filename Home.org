@@ -7,4 +7,4 @@ The project currently includes a number of libraries written in C or C++, includ
 - a resource management framework 
 - a number of OpenMAX IL components, like an MP3 decoder, a VP8 decoder, and audio and video renderers.
 
-There is also a test execution framework written in Python that can be used to create arbitrary multimedia graphs and use cases to exercise the Tizonia OpenMAX IL components. 
+There is also a test execution framework written in Python that can be used to create arbitrary multimedia graphs and use cases to exercise the Tizonia OpenMAX IL components.
