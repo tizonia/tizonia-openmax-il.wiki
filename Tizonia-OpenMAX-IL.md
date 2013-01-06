@@ -11,7 +11,7 @@
 ## Sample OpenMAX IL components
 
 * Binary File Reader
-* ALSA Audio Renderer
+* ALSA Audio renderer
 * libmad MP3 decoder
 * libvpx VP8 decoder
 * SDL YUV renderer
