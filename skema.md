@@ -65,7 +65,7 @@ simple2
 
 ### Install all available tags suites
 
-To install a tag or a suite, simply use the corresponding command. For example:
+To install a tag or suite, simply use the corresponding command. For example:
 
 ```
 [joni@gobo] [15:02] [~/work/skema/bin]: ./skema install_tag OMX_ComponentNameEnum
@@ -79,11 +79,18 @@ To install a tag or a suite, simply use the corresponding command. For example:
 
 ### Run a suite
 
-Once the tags and suites are installed, you can run one of the installed suites like this:
+Once the tags and suites have been installed, you can run one of the installed suites like this:
 
 
 ```
 [joni@gobo] [15:02] [~/work/skema/bin]: ./skema run_suite mp3playback --quiet
 
 ```
+
+### Suite execution results
+
+After the suite execution is complete, Skema output logs can be found in a directory under `/home/joni/.local/share/skema/results/`.
+
+An example log file can be found [here](SkemaSampleLog)
+
 
