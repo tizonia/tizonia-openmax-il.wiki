@@ -6,7 +6,7 @@ Skema parses the so-called **suites**. These are XML files that have associated 
 
 Skema suites are located under the `skema/skema/suites` folder within Skema's repository. Whenever an XML suite is loaded and parsed by Skema, Skema executes each of the XML tags found in the file. 
 
-XML tags are associated to Python modules of the same name. An example of Skema XML tag is **OMX_SendCommand**. This tag is defined in `OMX_SendCommand.py`. Whenever the `OMX_SendCommand` XML tag is parsed, the corresponding Python module is loaded and executed. These `tag` modules are written using Python Ctypes library, which is used in Skema to load the IL Core dynamic library from Python. This allows Skema to load and drive any OpenMAX IL component visible to the IL Core.
+XML tags are associated to Python modules of the same name. An example of Skema XML tag is **OMX_SendCommand**. This tag is defined in `OMX_SendCommand.py`. Whenever the `OMX_SendCommand` XML tag is parsed, the corresponding `OMX_SendCommand.py` Python module is loaded and executed. These `tag` modules are written making use of Python's [Ctypes](http://docs.python.org/2/library/ctypes.html) library, which is used in Skema to load the IL Core dynamic library from Python. This allows Skema to load and drive any OpenMAX IL component visible to the IL Core.
 
 ## How to run Skema
 
