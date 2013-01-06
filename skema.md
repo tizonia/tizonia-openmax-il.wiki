@@ -1,4 +1,3 @@
-
 ## Skema test execution framework - An introduction
 
 With Skema, you can create tests suites using an XML syntax like [this](Mp3Playback01). 
@@ -7,14 +6,14 @@ Skema parses the so-called **suites**. These are XML files that have associated 
 
 Skema suites are located under the `skema/skema/suites` folder within Skema's repository. Whenever an XML suite is loaded and parsed by Skema, Skema executes each of the XML tags found in the file. 
 
-XML tags are associated to Python modules of the same name. An example of Skema XML tag is **OMX_SendCommand**. This tag is defined in `OMX_SendCommand.py`. Whenever an XML tag is parsed, the corresponding Python module is loaded and executed. These `tag` modules are written using Python Ctypes library, which is used to load the IL Core dynamic library from Python. This allows Skema to load and drive any OpenMAX IL component visible to the IL Core.
+XML tags are associated to Python modules of the same name. An example of Skema XML tag is **OMX_SendCommand**. This tag is defined in `OMX_SendCommand.py`. Whenever the `OMX_SendCommand` XML tag is parsed, the corresponding Python module is loaded and executed. These `tag` modules are written using Python Ctypes library, which is used in Skema to load the IL Core dynamic library from Python. This allows Skema to load and drive any OpenMAX IL component visible to the IL Core.
 
-### How to run
+### How to run Skema
 
-There a number of available commands:
+Run `skema help` for the available commands:
 
 ```
-[joni@gobo] [05:02] [~/work/skema/bin]: ./skema help
+[joni@gobo] [15:02] [~/work/skema/bin]: ./skema help
 
 Available commands:
 
@@ -33,4 +32,29 @@ Available commands:
 To access extended help on a command use 'skema help [command]'
 ```
 
-First, you ne
+Firstly, you will need to install all the available tags and suites found under Skema's source tree. The available suites and tags can be listed like this:
+
+```
+[joni@gobo] [15:02] [~/work/skema/bin]: ./skema list_tags
+OMX_ComponentNameEnum
+OMX_Deinit
+OMX_ExpectEvent
+OMX_FreeHandle
+OMX_GetComponentVersion
+OMX_GetContentURI
+OMX_GetHandle
+OMX_GetParameter
+OMX_Init
+OMX_RoleOfComponentEnum
+OMX_SendCommand
+OMX_SetContentURI
+OMX_SetParameter
+OMX_SetupTunnel
+[joni@gobo] [15:02] [~/work/skema/bin]: ./skema list_suites
+compnames
+mp3playback
+pcmplayback
+roleofcomp
+simple2
+```
+
