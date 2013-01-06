@@ -24,4 +24,4 @@ There is also a test execution framework written in Python that can be used to c
 
 * Skema test execution framework
   With Skema, you can create test cases using XML syntax like this:
-  - [[Mp3Playback01.html][Mp3Playback01 skema suite]]
+  - [[./Mp3Playback01.html][Mp3Playback01 skema suite]]
