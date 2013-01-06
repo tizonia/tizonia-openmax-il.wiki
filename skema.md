@@ -1,7 +1,36 @@
-Skema test execution framework 
-==============================
 
-An introduction
----------------
+## Skema test execution framework - An introduction
 
-With Skema, you can create tests cases using XML syntax like [this](Mp3Playback01):
+With Skema, you can create tests suites using an XML syntax like [this](Mp3Playback01). 
+
+Skema parses the so-called **suites**. These are XML files that have associated a python script of the same name.  For example, in order to define a new suite, e.g. **mp3playback**, you need to produce a  `mp3playback.xml` and a `mp3playback.py` files.
+
+Skema suites are located under the `skema/skema/suites` folder within Skema's repository. Whenever an XML suite is loaded and parsed by Skema, Skema executes each of the XML tags found in the file. 
+
+XML tags are associated to Python modules of the same name. An example of Skema XML tag is **OMX_SendCommand**. This tag is defined in `OMX_SendCommand.py`. Whenever an XML tag is parsed, the corresponding Python module is loaded and executed. These `tag` modules are written using Python Ctypes library, which is used to load the IL Core dynamic library from Python. This allows Skema to load and drive any OpenMAX IL component visible to the IL Core.
+
+### How to run
+
+There a number of available commands:
+
+```
+[joni@gobo] [05:02] [~/work/skema/bin]: ./skema help
+
+Available commands:
+
+  list_installed_suites
+  list_installed_tags
+  help
+  list_suites
+  uninstall_tag
+  version
+  install_suite
+  run_suite
+  list_tags
+  uninstall_suite
+  install_tag
+
+To access extended help on a command use 'skema help [command]'
+```
+
+First, you ne
