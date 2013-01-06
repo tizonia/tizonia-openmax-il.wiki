@@ -1,4 +1,4 @@
-**[Tizonia OpenMAX IL](Tizonia)** | **[Skema](Skema)** | **[[ReleaseNotes]]** | **[[RoadMap]]**
+**[[Tizonia]]** | **[[Skema]]** | **[[ReleaseNotes]]** | **[[RoadMap]]**
 
 
 Tizonia OpenMAX IL
