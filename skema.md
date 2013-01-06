@@ -8,7 +8,9 @@ Skema suites are located under the `skema/skema/suites` folder within Skema's re
 
 XML tags are associated to Python modules of the same name. An example of Skema XML tag is **OMX_SendCommand**. This tag is defined in `OMX_SendCommand.py`. Whenever the `OMX_SendCommand` XML tag is parsed, the corresponding Python module is loaded and executed. These `tag` modules are written using Python Ctypes library, which is used in Skema to load the IL Core dynamic library from Python. This allows Skema to load and drive any OpenMAX IL component visible to the IL Core.
 
-### How to run Skema
+## How to run Skema
+
+### Available Skema commands
 
 Run `skema help` for the available commands:
 
@@ -31,6 +33,8 @@ Available commands:
 
 To access extended help on a command use 'skema help [command]'
 ```
+
+### List all available XML tags and Skema suites
 
 Firstly, you will need to install all the available tags and suites found under Skema's source tree. The available suites and tags can be listed like this:
 
@@ -58,3 +62,15 @@ roleofcomp
 simple2
 ```
 
+### Install all available tags suites
+
+To install a tag or a suite, simply use the corresponding command. For example:
+
+```
+[joni@gobo] [15:02] [~/work/skema/bin]: ./skema install_tag OMX_ComponentNameEnum
+...
+
+[joni@gobo] [15:02] [~/work/skema/bin]: ./skema install_suite compnames
+...
+
+```
