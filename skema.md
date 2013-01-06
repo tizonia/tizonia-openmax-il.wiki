@@ -4,9 +4,9 @@ With Skema, you can create tests suites using an XML syntax like [this](Mp3Playb
 
 Skema parses the so-called **suites**. These are XML files that have associated a python script of the same name.  For example, in order to define a new suite, e.g. **mp3playback**, you need to produce a  `mp3playback.xml` and a `mp3playback.py` files.
 
-Skema suites are located under the `skema/skema/suites` folder within Skema's repository. Whenever an XML suite is loaded and parsed by Skema, Skema executes each of the XML tags found in the file. 
+Skema suites are located under the [skema/skema/suites](https://github.com/tizonia/skema/tree/master/skema/suites) folder in Skema's repository. Whenever an XML suite is loaded and parsed by Skema, it executes each of the XML tags found in the file. 
 
-Similarly, XML tags are associated to Python modules of the same name. Skema XML tags are located under the `skema/skema/tags` folder in Skema's repository. An example of Skema XML tag is **OMX_SendCommand**. This tag is defined in `OMX_SendCommand.py`. Whenever the `OMX_SendCommand` XML tag is parsed, the corresponding `OMX_SendCommand.py` Python module is loaded and executed. These `tag` modules are written making use of Python's [Ctypes](http://docs.python.org/2/library/ctypes.html) library, which is used in Skema to load the IL Core dynamic library from Python. This allows Skema to load and drive any OpenMAX IL component visible to the IL Core.
+The execution of the XML tags is possible becaue each tag is associated to a Python module of the same name. Skema XML tags are located under the [skema/skema/tags](https://github.com/tizonia/skema/tree/master/skema/tags) folder in Skema's repository. An example of Skema XML tag is **OMX_SendCommand**. This tag is defined in [OMX_SendCommand.py](https://github.com/tizonia/skema/blob/master/skema/tags/OMX_SendCommand.py). Whenever the `OMX_SendCommand` XML tag is parsed, the corresponding `OMX_SendCommand.py` Python module is loaded and executed. These `tag` modules are written making use of the [Ctypes](http://docs.python.org/2/library/ctypes.html)-based [omxil12.py](https://github.com/tizonia/skema/blob/master/skema/omxil12.py) library, which is used in Skema to load and use the IL Core dynamic library using Python. This allows Skema's Python code to load and drive any OpenMAX IL component visible to the IL Core.
 
 ## How to run Skema
 
@@ -92,5 +92,4 @@ Once the tags and suites have been installed, you can run one of the installed s
 After the suite execution is complete, Skema output logs can be found in a directory under `$HOME/.local/share/skema/results/`.
 
 An example of Skema log file can be found [here](Skema log files)
-
 
