@@ -54,6 +54,7 @@ OMX_SendCommand
 OMX_SetContentURI
 OMX_SetParameter
 OMX_SetupTunnel
+
 [joni@gobo] [15:02] [~/work/skema/bin]: ./skema list_suites
 compnames
 mp3playback
@@ -74,3 +75,15 @@ To install a tag or a suite, simply use the corresponding command. For example:
 ...
 
 ```
+
+
+### Run a suite
+
+Once the tags and suites are installed, you can run one of the installed suites like this:
+
+
+```
+[joni@gobo] [15:02] [~/work/skema/bin]: ./skema run_suite mp3playback --quiet
+
+```
+
