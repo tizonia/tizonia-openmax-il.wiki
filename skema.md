@@ -89,8 +89,8 @@ Once the tags and suites have been installed, you can run one of the installed s
 
 ### Suite execution results
 
-After the suite execution is complete, Skema output logs can be found in a directory under `/home/joni/.local/share/skema/results/`.
+After the suite execution is complete, Skema output logs can be found in a directory under `$HOME/.local/share/skema/results/`.
 
-An example log file can be found [here](SkemaSampleLog)
+An example of Skema log file can be found [here](SkemaSampleLog)
 
 
