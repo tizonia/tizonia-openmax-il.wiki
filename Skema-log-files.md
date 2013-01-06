@@ -1,4 +1,6 @@
-## Example suite execution log file
+## Example log file
+
+This is the output produced by Skema after running the `mp3playback` XML suite.
 ```
 2013-01-05 03:58:44,406 - INFO : log
 2013-01-05 03:58:44,408 - INFO : [Use Case : Mp3Playback01]
