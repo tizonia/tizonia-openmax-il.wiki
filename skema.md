@@ -2,7 +2,7 @@
 
 With Skema, you can create tests suites using an XML syntax like [this](Mp3Playback01). 
 
-Skema parses the so-called **suites**. These are XML files that have associated a python script of the same name.  For example, in order to define a new suite, e.g. **mp3playback**, you need to produce a  `mp3playback.xml` and a `mp3playback.py` files.
+Skema parses the so-called **suites**. These are XML files that have associated a python script of the same name.  For example, in order to define a new suite, e.g. **Mp3Playback**, you need to produce a  `Mp3Playback.xml` and a `Mp3Playback.py` files.
 
 Skema suites are located under the [skema/skema/suites](https://github.com/tizonia/skema/tree/master/skema/suites) folder in Skema's repository. Whenever an XML suite is loaded and parsed by Skema, it executes each of the XML tags found in the file. 
 
@@ -56,11 +56,11 @@ OMX_SetParameter
 OMX_SetupTunnel
 
 [joni@gobo] [15:02] [~/work/skema/bin]: ./skema list_suites
-compnames
-mp3playback
-pcmplayback
-roleofcomp
-simple2
+ComponentNameEnum
+RoleOfComponentEnum
+PcmPlayback
+Mp3Playback
+Vp8Playback
 ```
 
 ### Install all available tags suites
@@ -83,7 +83,7 @@ Once the tags and suites have been installed, you can run one of the installed s
 
 
 ```
-[joni@gobo] [15:02] [~/work/skema/bin]: ./skema run_suite mp3playback --quiet
+[joni@gobo] [15:02] [~/work/skema/bin]: ./skema run_suite Mp3Playback --quiet
 
 ```
 
