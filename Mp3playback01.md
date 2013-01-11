@@ -7,16 +7,16 @@
 
 <Suite>
 
-  <Case name="Mp3Playback01">
-    <OMX_Init ilcorelib= "/home/joni/temp/lib/libtizcore.so"/>
+  <Case name="Mp3Playback101">
+    <OMX_Init ilcorelib= "/home/user/temp/lib/libtizcore.so"/>
 
     <OMX_GetHandle name="OMX.Aratelia.file_reader.binary" alias="fr" />
     <OMX_GetHandle name="OMX.Aratelia.audio_renderer.pcm" alias="ar" />
-    <OMX_GetHandle name="OMX.Aratelia.audio_decoder.mp3" alias="de" />
+    <OMX_GetHandle name="OMX.Aratelia.audio_decoder.mp3" alias="ad" />
 
     <OMX_GetComponentVersion alias="fr" />
     <OMX_GetComponentVersion alias="ar" />
-    <OMX_GetComponentVersion alias="de" />
+    <OMX_GetComponentVersion alias="ad" />
 
     <OMX_GetParameter index="OMX_IndexParamPortDefinition" alias="ar" port="0"
                       expect="OMX_ErrorNone"/>
@@ -28,14 +28,14 @@
     <OMX_SetParameter index="OMX_IndexParamCompBufferSupplier" alias="ar"
                       port="0" eBufferSupplier="2" expect="OMX_ErrorNone"/>
 
-    <OMX_GetParameter index="OMX_IndexParamCompBufferSupplier" alias="de"
+    <OMX_GetParameter index="OMX_IndexParamCompBufferSupplier" alias="ad"
                       port="0" expect="OMX_ErrorNone"/>
-    <OMX_SetParameter index="OMX_IndexParamCompBufferSupplier" alias="de"
+    <OMX_SetParameter index="OMX_IndexParamCompBufferSupplier" alias="ad"
                       port="0" eBufferSupplier="2" expect="OMX_ErrorNone"/>
 
-    <OMX_GetParameter index="OMX_IndexParamCompBufferSupplier" alias="de"
+    <OMX_GetParameter index="OMX_IndexParamCompBufferSupplier" alias="ad"
                       port="1" expect="OMX_ErrorNone"/>
-    <OMX_SetParameter index="OMX_IndexParamCompBufferSupplier" alias="de"
+    <OMX_SetParameter index="OMX_IndexParamCompBufferSupplier" alias="ad"
                       port="1" eBufferSupplier="2" expect="OMX_ErrorNone"/>
 
     <OMX_GetParameter index="OMX_IndexParamCompBufferSupplier" alias="fr"
@@ -52,20 +52,20 @@
 
     <OMX_GetContentURI alias="fr" port="0" expect="OMX_ErrorNone"/>
     <OMX_SetContentURI alias="fr"
-                       port="0" uri="/home/joni/temp/tizonia_test_media/mp3/Emmas_Mini_-_Lost.mp3"
+                       port="0" uri="/home/user/temp/tizonia_test_media/mp3/lost.mp3"
                        expect="OMX_ErrorNone"/>
 
-    <OMX_SetupTunnel outcomp="fr" outport="0" incomp="de" inport="0"
+    <OMX_SetupTunnel outcomp="fr" outport="0" incomp="ad" inport="0"
                      expect="OMX_ErrorNone"/>
 
-    <OMX_SetupTunnel outcomp="de" outport="1" incomp="ar" inport="0"
+    <OMX_SetupTunnel outcomp="ad" outport="1" incomp="ar" inport="0"
                      expect="OMX_ErrorNone"/>
 
-<!-- Transition to OMX_StateIdle -->
+<!-- Transition graph to OMX_StateIdle -->
     <OMX_SendCommand comp="ar" cmd="OMX_CommandStateSet"
                      nparam1="OMX_StateIdle" cmddata="0"
                      expect="OMX_ErrorNone"/>
-    <OMX_SendCommand comp="de" cmd="OMX_CommandStateSet"
+    <OMX_SendCommand comp="ad" cmd="OMX_CommandStateSet"
                      nparam1="OMX_StateIdle" cmddata="0"
                      expect="OMX_ErrorNone"/>
 
@@ -79,7 +79,7 @@
                      nparam1="OMX_StateIdle" cmddata="0"
                      expect="OMX_ErrorNone"/>
 
-    <OMX_ExpectEvent comp="de" evt="OMX_EventCmdComplete"
+    <OMX_ExpectEvent comp="ad" evt="OMX_EventCmdComplete"
                      ndata1="OMX_CommandStateSet"
                      ndata2="OMX_StateIdle"
                      peventdata="0"
@@ -90,7 +90,7 @@
                      peventdata="0"
                      timeout="1"/>
 
-<!-- Transition to OMX_StateExecuting -->
+<!-- Transition graph to OMX_StateExecuting -->
     <OMX_SendCommand comp="ar" cmd="OMX_CommandStateSet"
                      nparam1="OMX_StateExecuting" cmddata="0"
                      expect="OMX_ErrorNone"/>
@@ -100,10 +100,10 @@
                      peventdata="0"
                      timeout="20"/>
 
-    <OMX_SendCommand comp="de" cmd="OMX_CommandStateSet"
+    <OMX_SendCommand comp="ad" cmd="OMX_CommandStateSet"
                      nparam1="OMX_StateExecuting" cmddata="0"
                      expect="OMX_ErrorNone"/>
-    <OMX_ExpectEvent comp="de" evt="OMX_EventCmdComplete"
+    <OMX_ExpectEvent comp="ad" evt="OMX_EventCmdComplete"
                      ndata1="OMX_CommandStateSet"
                      ndata2="OMX_StateExecuting"
                      peventdata="0"
@@ -118,25 +118,19 @@
                      peventdata="0"
                      timeout="20"/>
 
-<!-- Wait for EOS -->
-<!--     <OMX_ExpectEvent comp="fr" evt="OMX_EventBufferFlag" -->
-<!--                      ndata1="0" -->
-<!--                      ndata2="1" -->
-<!--                      peventdata="0" -->
-<!--                      timeout="12"/> -->
-
+<!-- Await EOS -->
     <OMX_ExpectEvent comp="ar" evt="OMX_EventBufferFlag"
                      ndata1="0"
                      ndata2="1"
                      peventdata="0"
                      timeout="12000"/>
 
-<!-- Transition to OMX_StateIdle -->
+<!-- Transition graph back to OMX_StateIdle -->
     <OMX_SendCommand comp="fr" cmd="OMX_CommandStateSet"
                      nparam1="OMX_StateIdle" cmddata="0"
                      expect="OMX_ErrorNone"/>
 
-    <OMX_SendCommand comp="de" cmd="OMX_CommandStateSet"
+    <OMX_SendCommand comp="ad" cmd="OMX_CommandStateSet"
                      nparam1="OMX_StateIdle" cmddata="0"
                      expect="OMX_ErrorNone"/>
 
@@ -146,7 +140,7 @@
                      peventdata="0"
                      timeout="1"/>
 
-    <OMX_SendCommand comp="de" cmd="OMX_CommandStateSet"
+    <OMX_SendCommand comp="ad" cmd="OMX_CommandStateSet"
                      nparam1="OMX_StateIdle" cmddata="0"
                      expect="OMX_ErrorNone"/>
 
@@ -159,17 +153,17 @@
                      ndata2="OMX_StateIdle"
                      peventdata="0"
                      timeout="1"/>
-    <OMX_ExpectEvent comp="de" evt="OMX_EventCmdComplete"
+    <OMX_ExpectEvent comp="ad" evt="OMX_EventCmdComplete"
                      ndata1="OMX_CommandStateSet"
                      ndata2="OMX_StateIdle"
                      peventdata="0"
                      timeout="1"/>
 
-<!-- Transition to OMX_StateLoaded -->
+<!-- Transition graph back to OMX_StateLoaded -->
     <OMX_SendCommand comp="ar" cmd="OMX_CommandStateSet"
                      nparam1="OMX_StateLoaded" cmddata="0"
                      expect="OMX_ErrorNone"/>
-    <OMX_SendCommand comp="de" cmd="OMX_CommandStateSet"
+    <OMX_SendCommand comp="ad" cmd="OMX_CommandStateSet"
                      nparam1="OMX_StateLoaded" cmddata="0"
                      expect="OMX_ErrorNone"/>
     <OMX_SendCommand comp="fr" cmd="OMX_CommandStateSet"
@@ -180,7 +174,7 @@
                      ndata2="OMX_StateLoaded"
                      peventdata="0"
                      timeout="1"/>
-    <OMX_ExpectEvent comp="de" evt="OMX_EventCmdComplete"
+    <OMX_ExpectEvent comp="ad" evt="OMX_EventCmdComplete"
                      ndata1="OMX_CommandStateSet"
                      ndata2="OMX_StateLoaded"
                      peventdata="0"
@@ -191,8 +185,14 @@
                      peventdata="0"
                      timeout="1"/>
 
+    <OMX_TeardownTunnel outcomp="fr" outport="0" incomp="ad" inport="0"
+                        expect="OMX_ErrorNone"/>
+
+    <OMX_TeardownTunnel outcomp="ad" outport="1" incomp="ar" inport="0"
+                        expect="OMX_ErrorNone"/>
+
     <OMX_FreeHandle alias="ar" />
-    <OMX_FreeHandle alias="de" />
+    <OMX_FreeHandle alias="ad" />
     <OMX_FreeHandle alias="fr" />
     <OMX_Deinit />
   </Case>
