@@ -1,12 +1,18 @@
+**[[Tizonia OpenMAX IL]]** | **[[Skema]]** | **[[ImplementationStatus]]** | **[[RoadMap]]** | **[[Acknowledgments]]**
+
 ## Skema test execution framework - An introduction
 
-With Skema, you can create tests suites using an XML syntax like [this](Mp3Playback01). 
+With Skema, you can create OpenMAX IL tests suites using an XML syntax like [this](Mp3Playback101).
 
-Skema parses the so-called **suites**. These are XML files that have associated a python script of the same name.  For example, in order to define a new suite, e.g. **Mp3Playback**, you need to produce a  `Mp3Playback.xml` and a `Mp3Playback.py` files.
+In Skema, a *suite* is a python module that has a XML file associated to it. The python module contains a small number of Python code needed by Skema to locate and execute the XML-based script. The associated XML script represents describes the tests cases to be run and the OpenMAX IL operations to be executed in each of the test cases. For example, in order to define a new test suite with a number of mp3 playback test cases, e.g. **Mp3Playback101**, one would produce a  `Mp3Playback101.xml` and a `Mp3Playback101.py` files.
 
-Skema suites are located under the [skema/skema/suites](https://github.com/tizonia/skema/tree/master/skema/suites) folder in Skema's repository. Whenever an XML suite is loaded and parsed by Skema, it executes each of the XML tags found in the file. 
+Skema suites are placed under the [skema/skema/suites](https://github.com/tizonia/skema/tree/master/skema/suites) folder in Skema's repository. Whenever an XML suite is loaded and parsed by Skema, it sequencially **executes** each of the XML tags found in the XML script.
 
-The execution of the XML tags is possible because each tag is associated to a Python module of the same name. Skema XML tags are located under the [skema/skema/tags](https://github.com/tizonia/skema/tree/master/skema/tags) folder in Skema's repository. An example of Skema XML tag is **OMX_SendCommand**. This tag is defined in [OMX_SendCommand.py](https://github.com/tizonia/skema/blob/master/skema/tags/OMX_SendCommand.py). Whenever the `OMX_SendCommand` XML tag is parsed, the corresponding `OMX_SendCommand.py` Python module is loaded and executed. These `tag` modules are written making use of the [Ctypes](http://docs.python.org/2/library/ctypes.html)-based [omxil12.py](https://github.com/tizonia/skema/blob/master/skema/omxil12.py) library, which is used in Skema to load and use the IL Core dynamic library using Python. This allows Skema's Python code to load and drive any OpenMAX IL component visible to the IL Core.
+The *execution* of the XML tags is possible because each tag found is automatically associated to a Python module of the same name. Skema tries and loads XML tag modules from the [skema/skema/tags](https://github.com/tizonia/skema/tree/master/skema/tags) folder in Skema's repository. An example of Skema XML tag is **OMX_SendCommand**. This tag is defined in [OMX_SendCommand.py](https://github.com/tizonia/skema/blob/master/skema/tags/OMX_SendCommand.py). Whenever the `OMX_SendCommand` XML tag is parsed, the corresponding `OMX_SendCommand.py` Python module is loaded and executed. These `tag` modules make use of the [Ctypes](http://docs.python.org/2/library/ctypes.html)-based [omxil12.py](https://github.com/tizonia/skema/blob/master/skema/omxil12.py) library, which is used in Skema to dynamically load IL Core and access the IL API from the convenience of the Python language. This way Skema acts as an IL Client that can load and drive any OpenMAX IL component visible to the IL Core.
+
+
+## How to install Skema
+For now, the recommended way to try Tizonia and Skema is use the [download tool](http://tizonia.org/download/index.html).
 
 ## How to run Skema
 
@@ -41,6 +47,7 @@ Firstly, you will need to install all the available tags and suites found under 
 ```
 [joni@gobo] [15:02] [~/work/skema/bin]: ./skema list_tags
 OMX_ComponentNameEnum
+OMX_ComponentOfRoleEnum
 OMX_Deinit
 OMX_ExpectEvent
 OMX_FreeHandle
@@ -51,15 +58,19 @@ OMX_GetParameter
 OMX_Init
 OMX_RoleOfComponentEnum
 OMX_SendCommand
+OMX_SetComponentRole
 OMX_SetContentURI
 OMX_SetParameter
 OMX_SetupTunnel
+OMX_TeardownTunnel
 
 [joni@gobo] [15:02] [~/work/skema/bin]: ./skema list_suites
 ComponentNameEnum
-RoleOfComponentEnum
-PcmPlayback
+ComponentOfRoleEnum
+ILCoreTests
 Mp3Playback
+PcmPlayback
+RoleOfComponentEnum
 Vp8Playback
 ```
 

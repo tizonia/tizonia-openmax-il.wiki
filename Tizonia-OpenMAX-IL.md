@@ -1,14 +1,16 @@
-## libtizonia : The base component library
+**[[Tizonia OpenMAX IL]]** | **[[Skema]]** | **[[ImplementationStatus]]** | **[[RoadMap]]** | **[[Acknowledgments]]**
 
-## libtizcore : The OpenMAX IL Core
+## The base component library : 'libtizonia'
 
-## libtizosal : A OS abstraction and utility library
+## The OpenMAX IL Core: 'libtizcore'
 
-## tizrd : The Tizonia Resource Manager daemon
+## A OS abstraction and utility library : 'libtizosal'
 
-## libtizproxy : A RM client library
+## The Tizonia Resource Manager daemon: 'tizrd'
 
-## Sample OpenMAX IL components
+## A RM client library : 'libtizproxy'
+
+## OpenMAX IL components
 
 * Binary File Reader
 * ALSA Audio renderer
