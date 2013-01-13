@@ -4,7 +4,7 @@ NOTE: This wiki is work-in-progress.
 
 ## Introduction
 
-Since Tizonia OpenMAX IL is currently a work in progress, this section aims to
+Tizonia OpenMAX IL is currently a work in progress. This section aims to
 provide an overview of what things are the currently implemented and what
 things are still missing. This section is written in the context of the OpenMAX
 IL 1.2 provisional specification.
@@ -14,7 +14,7 @@ IL 1.2 provisional specification.
 ### Things that work
 
 *Base* profile communication:
-- Direct buffer passing between IL Client and component,
+- Direct buffer passing between IL Client and components,
 - port enable, disable and flush of non-tunneled ports
 
 *Interop* profile communication:
