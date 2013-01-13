@@ -2,9 +2,9 @@
 
 ## Skema test execution framework - An introduction
 
-Skema is a test execution framework that lets you define and run OpenMAX IL tests suites using an easy-to-program XML syntax like [this](Mp3Playback101).
+Skema is a test execution framework that lets you define and run OpenMAX IL tests *suites* using an easy-to-program XML syntax like [this](Mp3Playback101).
 
-In Skema, a *suite* is a python module that has an associated XML script. The python module simply contains a small number of Python code needed by Skema to locate and execute the XML-based script. The associated XML script is the really important bit. It is used to *describe the tests cases and the OpenMAX IL operations that will be executed in each of the test cases*. For example, in order to define a new test suite with a number of mp3 playback test cases, a  [Mp3Playback.xml](https://github.com/tizonia/skema/tree/master/skema/suites/Mp3Playback.xml) and a [Mp3Playback.py](https://github.com/tizonia/skema/tree/master/skema/suites/Mp3Playback.py) files would be produced.
+In Skema, a **suite** is a python module that has an associated XML script. The python module simply contains a small number of Python code needed by Skema to locate and execute the XML-based script. The associated XML script is the really important bit. It is used to **describe tests cases and the OpenMAX IL operations that will be executed in each test case**. For instance, in order to define a new test suite with a number of mp3 playback test cases, a  [Mp3Playback.xml](https://github.com/tizonia/skema/tree/master/skema/suites/Mp3Playback.xml) and a [Mp3Playback.py](https://github.com/tizonia/skema/tree/master/skema/suites/Mp3Playback.py) files would be produced.
 
 Skema suites are placed under the [skema/skema/suites](https://github.com/tizonia/skema/tree/master/skema/suites) folder in Skema's repository. Whenever a XML suite is loaded and parsed, Skema **sequentially executes** each of the XML tags found in the script.
 
@@ -17,7 +17,8 @@ tag is parsed, the corresponding Python module `OMX_SendCommand.py` is loaded an
 ## How to install Skema
 For now, the recommended way to try Tizonia and Skema is use the [download tool](http://tizonia.org/download/index.html).
 
-## How to run Skemaags is possible because each tag is automatically associated to a Python module of the same name. Skema tries and loads X
+## How to run Skema
+The following sections explain the typical workflow 
 
 ### Available Skema commands
 
