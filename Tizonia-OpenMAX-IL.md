@@ -36,7 +36,11 @@ The following OpenMAX IL 1.2 components are currently present in the Tizonia rep
 
 These are typically work in progress components that do not yet include a processing function implementation.
 
-TODO
+| Component             | OMX Name                                | Roles                     | Description |
+| --------------------- |---------------------------------------- | ------------------------- | ----------- |
+| Webp encoder          | `OMX.Aratelia.image_encoder.webp`       | `image_encoder.webp`      |             |
+| Webp decoder          | `OMX.Aratelia.image_decoder.webp`       | `image_decoder.webp`      |             |
+| Vp8 encoder          | `OMX.Aratelia.video_encoder.vp8`        | `video_encoder.vp8`        |             |
 
 ### Test components
 
