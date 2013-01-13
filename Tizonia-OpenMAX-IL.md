@@ -1,52 +1,54 @@
 **[[Home]]** | **[[Tizonia OpenMAX IL]]** | **[[Skema]]** | **[[Implementation Status]]** | **[[RoadMap]]** | **[[Acknowledgements]]**
 
-## Introduction
+## The Tizonia OpenMAX IL framework
 
-The following sections provide a short description of the Tizonia OpenMAX IL set of libraries.
+Tizonia OpenMAX IL contains a number of libraries/modules to enable the creation of OpenMAX IL 1.2 components:
 
-| Module Name   | Description |
-| ------------- | ----------- |
-| libtizcore    | The OpenMAX IL 1.2 Core |
-| libtizonia    | An OpenMAX IL base component library |
-| tizrd         | A D-Bus based Resource Manager deamon process |
-| libtizrmproxy | A client library to talk to the RM process |
-| libtizosal    | A library of utilities and OS wrapped functions |
-
-## The OpenMAX IL Core: 'libtizcore'
-This is an implementaton of the OpenMAX IL core API defined in the OpenMAX IL 1.2 provisional specification. The following APIs are currently implemented:
-
-    OMX_ERRORTYPE OMX_Init(void);
-    OMX_ERRORTYPE OMX_Deinit(void);
-    OMX_ERRORTYPE OMX_ComponentNameEnum(OMX_STRING cComponentName, OMX_U32 nNameLength, OMX_U32 nIndex);
-    OMX_ERRORTYPE OMX_GetHandle(OMX_HANDLETYPE* pHandle, OMX_STRING cComponentName, OMX_PTR pAppData, OMX_CALLBACKTYPE* pCallBacks);
-    OMX_ERRORTYPE OMX_FreeHandle(OMX_HANDLETYPE hComponent);
-    OMX_ERRORTYPE OMX_SetupTunnel(OMX_HANDLETYPE hOutput, OMX_U32 nPortOutput, OMX_HANDLETYPE hInput, OMX_U32 nPortInput);
-    OMX_ERRORTYPE OMX_TeardownTunnel(OMX_HANDLETYPE hOutput, OMX_U32 nPortOutput, OMX_HANDLETYPE hInput, OMX_U32 nPortInput);
-    OMX_ERRORTYPE OMX_ComponentOfRoleEnum(OMX_STRING compName, OMX_STRING role, OMX_U32 nIndex);
-    OMX_ERRORTYPE OMX_RoleOfComponentEnum(OMX_STRING role,  OMX_STRING compName,OMX_IN  OMX_U32 nIndex);
+| Module Name       | Description |
+| ----------------- | ----------- |
+| [[libtizcore]]    | The OpenMAX IL 1.2 Core |
+| [[libtizonia]]    | An OpenMAX IL base component library |
+| [[tizrmd]]        | A D-Bus based Resource Manager deamon process |
+| [[libtizrmproxy]] | A client library to talk to the RM process |
+| [[libtizosal]]    | A library of utilities and OS-wrapped functions |
 
 
-The following APIs are not implemented yet (no extensions currently available)
+## Tizonia OpenMAX IL components
 
-    OMX_ERRORTYPE OMX_GetCoreInterface(void ** ppItf, OMX_STRING cExtensionName);
-    void OMX_FreeCoreInterface(void * pItf);
+The following OpenMAX IL 1.2 components are currently present in the Tizonia repository, under the [tizcomps](https://github.com/tizonia/tizonia-openmax-il/tree/master/tizcomps) folder.
 
-## The base component library : 'libtizonia'
+### Working components (with varying levels of quality)
 
+| Component             | OMX Name                                | Roles                     | Description |
+| --------------------- |---------------------------------------- | ------------------------- | ----------- |
+| Binary File Reader    | `OMX.Aratelia.file_reader.binary`       | `audio_reader.binary`     |             |
+|                       |                                         | `video_reader.binary`     |             |
+|                       |                                         | `image_reader.binary`     |             |
+|                       |                                         | `other_reader.binary`     |             |
+| --------------------- |---------------------------------------- | ------------------------- | ----------- |
+| MP3 decoder           | `OMX.Aratelia.audio_decoder.mp3`        | `audio_decoder.mp3`       | Based on [libmad](http://www.underbit.com/products/mad/) |
+| --------------------- |---------------------------------------- | ------------------------- | ----------- |
+| VP8 decoder           | `OMX.Aratelia.video_decoder.vp8`        | `video_decoder.vp8`       | Based on [libvpx](http://www.webmproject.org/code/) |
+| --------------------- |---------------------------------------- | ------------------------- | ----------- |
+| Audio renderer        | `OMX.Aratelia.audio_renderer.pcm`       | `audio_renderer.pcm`      | Based on the [ALSA](http://www.alsa-project.org/main/index.php/Main_Page) |
+| --------------------- |---------------------------------------- | ------------------------- | ----------- |
+| Video renderer        | `OMX.Aratelia.iv_renderer.yuv.overlay`  | `iv_renderer.yuv.overlay` | Based on [libsdl](http://www.libsdl.org/) |
+| --------------------- |---------------------------------------- | ------------------------- | ----------- |
 
+### Test components
 
-## A OS abstraction and utility library : 'libtizosal'
+#### Skeleton components
 
-## The Tizonia Resource Manager daemon: 'tizrd'
+This are typically work in progress components that do not yet include a processing function implementation.
 
-## A RM client library : 'libtizproxy'
+TODO
 
-## OpenMAX IL components
+### Test components
 
-* Binary File Reader
-* ALSA Audio renderer
-* libmad MP3 decoder
-* libvpx VP8 decoder
-* SDL YUV renderer
-
-
+| Component              | OMX Name                                | Roles                          | Description |
+| ---------------------- |---------------------------------------- | ------------------------------ | ----------- |
+| Tizonia test component | `OMX.Aratelia.tizonia.test_component`   | `tizonia_test_component.role1` | Test component to support libtizonia's unit tests |
+|                        |                                         | `tizonia_test_component.role2` |             |
+| ---------------------- |---------------------------------------- | ------------------------------ | ----------- |
+| IL Core test component | `OMX.Aratelia.ilcore.test_component`    | `default`                      | Test component to support libtizcore's unit tests |
+| ---------------------- |---------------------------------------- | ------------------------------ | ----------- |
