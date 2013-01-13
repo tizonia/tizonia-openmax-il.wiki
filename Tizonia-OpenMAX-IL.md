@@ -10,7 +10,7 @@ Tizonia OpenMAX IL contains a number of libraries/modules to enable the creation
 | [[libtizonia]]    | An OpenMAX IL base component library |
 | [[tizrmd]]        | A D-Bus based Resource Manager deamon process |
 | [[libtizrmproxy]] | A client library to talk to the RM process |
-| [[libtizosal]]    | A library of utilities and OS-wrapped functions |
+| [[libtizosal]]    | A library of utilities and wrapped OS functions |
 
 
 ## Tizonia OpenMAX IL components
@@ -34,7 +34,7 @@ The following OpenMAX IL 1.2 components are currently present in the Tizonia rep
 
 #### Skeleton components
 
-This are typically work in progress components that do not yet include a processing function implementation.
+These are typically work in progress components that do not yet include a processing function implementation.
 
 TODO
 
