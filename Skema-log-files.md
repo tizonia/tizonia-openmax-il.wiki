@@ -10,7 +10,7 @@ This is the output produced by Skema after running the `mp3playback` XML suite.
 2013-01-05 19:58:44,417 - INFO : 
 2013-01-05 19:58:44,417 - INFO : 
 2013-01-05 19:58:44,417 - INFO : 
-2013-01-05 19:58:44,417 - INFO : [OMX_Init '/home/joni/temp/lib/libtizcore.so']
+2013-01-05 19:58:44,417 - INFO : [OMX_Init '/home/juanrubio/temp/lib/libtizcore.so']
 2013-01-05 19:58:44,429 - INFO : 
 2013-01-05 19:58:44,429 - INFO : [OMX_Init -> 'OMX_ErrorNone']
 2013-01-05 19:58:44,437 - INFO : 
@@ -294,19 +294,19 @@ This is the output produced by Skema after running the `mp3playback` XML suite.
 2013-01-05 19:58:44,595 - INFO : 	[struct_OMX_PARAM_CONTENTURITYPE]
 2013-01-05 19:58:44,595 - INFO : 	[nSize -> '264']
 2013-01-05 19:58:44,595 - INFO : 	[nVersion -> '00000201']
-2013-01-05 19:58:44,595 - INFO : 	[contentURI -> '/home/joni/temp2/tizonia_test_media/pcm/Tom_Fahy_-_81_-_5sec_le_signed_16_44_1_stereo.raw']
+2013-01-05 19:58:44,595 - INFO : 	[contentURI -> '/home/juanrubio/temp2/tizonia_test_media/pcm/Tom_Fahy_-_81_-_5sec_le_signed_16_44_1_stereo.raw']
 2013-01-05 19:58:44,595 - INFO : 
 2013-01-05 19:58:44,595 - INFO : [OMX_GetContentURI -> 'OMX_ErrorNone']
 2013-01-05 19:58:44,602 - INFO : 
 2013-01-05 19:58:44,602 - INFO : 
 2013-01-05 19:58:44,602 - INFO : 
 2013-01-05 19:58:44,602 - INFO : 
-2013-01-05 19:58:44,602 - INFO : [OMX_SetContentURI 'OMX_IndexParamContentURI' 'OMX.Aratelia.file_reader.binary:Port-0' '/home/joni/temp/tizonia_test_media/mp3/Emmas_Mini_-_Lost.mp3']
+2013-01-05 19:58:44,602 - INFO : [OMX_SetContentURI 'OMX_IndexParamContentURI' 'OMX.Aratelia.file_reader.binary:Port-0' '/home/juanrubio/temp/tizonia_test_media/mp3/Emmas_Mini_-_Lost.mp3']
 2013-01-05 19:58:44,603 - INFO : 
 2013-01-05 19:58:44,603 - INFO : 	[struct_OMX_PARAM_CONTENTURITYPE]
 2013-01-05 19:58:44,603 - INFO : 	[nSize -> '264']
 2013-01-05 19:58:44,603 - INFO : 	[nVersion -> '00000201']
-2013-01-05 19:58:44,603 - INFO : 	[contentURI -> '/home/joni/temp/tizonia_test_media/mp3/Emmas_Mini_-_Lost.mp3']
+2013-01-05 19:58:44,603 - INFO : 	[contentURI -> '/home/juanrubio/temp/tizonia_test_media/mp3/Emmas_Mini_-_Lost.mp3']
 2013-01-05 19:58:44,603 - INFO : 
 2013-01-05 19:58:44,603 - INFO : [OMX_SetContentURI -> 'OMX_ErrorNone']
 2013-01-05 19:58:44,611 - INFO : 

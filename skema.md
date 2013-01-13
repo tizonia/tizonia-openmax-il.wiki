@@ -25,7 +25,7 @@ The following sections explain the typical workflow
 Run `skema help` for the available commands:
 
 ```
-[joni@gobo] [15:02] [~/work/skema/bin]: ./skema help
+[juanrubio@gobo] [15:02] [~/work/skema/bin]: ./skema help
 
 Available commands:
 
@@ -49,7 +49,7 @@ To access extended help on a command use 'skema help [command]'
 Firstly, you will need to install all the available tags and suites found under Skema's source tree. The available suites and tags can be listed like this:
 
 ```
-[joni@gobo] [15:02] [~/work/skema/bin]: ./skema list_tags
+[juanrubio@gobo] [15:02] [~/work/skema/bin]: ./skema list_tags
 OMX_ComponentNameEnum
 OMX_ComponentOfRoleEnum
 OMX_Deinit
@@ -68,7 +68,7 @@ OMX_SetParameter
 OMX_SetupTunnel
 OMX_TeardownTunnel
 
-[joni@gobo] [15:02] [~/work/skema/bin]: ./skema list_suites
+[juanrubio@gobo] [15:02] [~/work/skema/bin]: ./skema list_suites
 ComponentNameEnum
 ComponentOfRoleEnum
 ILCoreTests
@@ -83,10 +83,10 @@ Vp8Playback
 To install a tag or suite, simply use the corresponding command. For example:
 
 ```
-[joni@gobo] [15:02] [~/work/skema/bin]: ./skema install_tag OMX_ComponentNameEnum
+[juanrubio@gobo] [15:02] [~/work/skema/bin]: ./skema install_tag OMX_ComponentNameEnum
 ...
 
-[joni@gobo] [15:02] [~/work/skema/bin]: ./skema install_suite compnames
+[juanrubio@gobo] [15:02] [~/work/skema/bin]: ./skema install_suite compnames
 ...
 
 ```
@@ -98,7 +98,7 @@ Once the tags and suites have been installed, you can run one of the installed s
 
 
 ```
-[joni@gobo] [15:02] [~/work/skema/bin]: ./skema run_suite Mp3Playback --quiet
+[juanrubio@gobo] [15:02] [~/work/skema/bin]: ./skema run_suite Mp3Playback --quiet
 
 ```
 
