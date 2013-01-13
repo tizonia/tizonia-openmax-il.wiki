@@ -3,6 +3,15 @@
 ## Introduction
 
 The following sections provide a short description of the Tizonia OpenMAX IL set of libraries.
+
+| Module Name   | Description |
+| ------------- | ----------- |
+| libtizcore    | The OpenMAX IL 1.2 Core |
+| libtizonia    | An OpenMAX IL base component library |
+| tizrd         | A D-Bus based Resource Manager deamon process |
+| libtizrmproxy | A client library to talk to the RM process |
+| libtizosal    | A library of utilities and OS wrapped functions |
+
 ## The OpenMAX IL Core: 'libtizcore'
 This is an implementaton of the OpenMAX IL core API defined in the OpenMAX IL 1.2 provisional specification. The following APIs are currently implemented:
 
