@@ -1,5 +1,4 @@
-**[[Tizonia OpenMAX IL]]** | **[[Skema]]** | **[[ImplementationStatus]]** | **[[RoadMap]]** | **[[Acknowledgments]]**
-
+**[[Home]]** | **[[Tizonia OpenMAX IL]]** | **[[Skema]]** | **[[ImplementationStatus]]** | **[[RoadMap]]** | **[[Acknowledgments]]**
 
 Tizonia OpenMAX IL
 ------------------
@@ -7,7 +6,7 @@ Tizonia OpenMAX IL
 Tizonia is an experimental implementation of the OpenMAX IL 1.2 provisional specification from The Khronos Group.
 
 The project currently includes a number of libraries written in C or C++, including:
--  an OpenMAX IL base component library, 
+-  an OpenMAX IL base component library,
 -  an implementation of the OpenMAX IL Core, 
 -  an OS abstraction/utility library, 
 -  a resource management framework 
