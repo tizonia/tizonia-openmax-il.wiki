@@ -1,3 +1,3 @@
-**[[Home]]** | **[[Tizonia OpenMAX IL]]** | **[[Skema]]** | **[[Implementation-Status]]** | **[[RoadMap]]** | **[[Acknowledgements]]**
+**[[Home]]** | **[[Tizonia OpenMAX IL]]** | **[[Skema]]** | **[[Implementation Status]]** | **[[RoadMap]]** | **[[Acknowledgements]]**
 
 TODO
