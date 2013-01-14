@@ -25,7 +25,7 @@ All *IL Commands* are implemented, including `OMX_CommandMarkBuffer`
 
 __IL 1.2 dynamic buffer allocation__, (a.k.a. no pre-announcements mode) is implemented.
 
-__IL 1.2 slaving Behaviour of port settings__ (see IL 1.2 section 3.5) is implemented.
+__IL 1.2 slaving behaviour of port settings__ (see IL 1.2 section 3.5) is implemented.
 
 __IL 1.2 updated flush behaviour__, is implemented.
 
@@ -42,7 +42,7 @@ __IL 1.2 updated error codes__. This is (for the most part) implemented.
 
 ## libtizcore
 
-ALl the IL Core API is implemented, except for the IL Core extensions API (see [[libtizcore]]).
+All the IL Core APIs are implemented except for the IL Core extensions API (see [[libtizcore]]).
 
 
 ### Work in progress

@@ -2,12 +2,12 @@
 
 ## The Tizonia OpenMAX IL framework
 
-Tizonia OpenMAX IL contains a number of libraries/modules to enable the creation of OpenMAX IL 1.2 components:
+Tizonia OpenMAX IL contains a number of modules/libraries:
 
 | Module Name       | Description |
 | ----------------- | ----------- |
 | [[libtizcore]]    | The OpenMAX IL 1.2 Core |
-| [[libtizonia]]    | An OpenMAX IL base component library |
+| [[libtizonia]]    | An OpenMAX IL 1.2 base component library |
 | [[tizrmd]]        | A D-Bus based Resource Manager deamon process |
 | [[libtizrmproxy]] | A client library to talk to the RM process |
 | [[libtizosal]]    | A library of utilities and wrapped OS functions |
@@ -15,7 +15,7 @@ Tizonia OpenMAX IL contains a number of libraries/modules to enable the creation
 
 ## Tizonia OpenMAX IL components
 
-The following OpenMAX IL 1.2 components are currently present in the Tizonia repository, under the [tizcomps](https://github.com/tizonia/tizonia-openmax-il/tree/master/tizcomps) folder.
+The following OpenMAX IL 1.2 components are currently present in the Tizonia repositories, under the [tizcomps](https://github.com/tizonia/tizonia-openmax-il/tree/master/tizcomps) folder.
 
 ### Working components (with varying levels of quality)
 
@@ -40,7 +40,7 @@ These are typically work in progress components that do not yet include a proces
 | --------------------- |---------------------------------------- | ------------------------- | ----------- |
 | Webp encoder          | `OMX.Aratelia.image_encoder.webp`       | `image_encoder.webp`      |             |
 | Webp decoder          | `OMX.Aratelia.image_decoder.webp`       | `image_decoder.webp`      |             |
-| Vp8 encoder          | `OMX.Aratelia.video_encoder.vp8`        | `video_encoder.vp8`        |             |
+| Vp8 encoder           | `OMX.Aratelia.video_encoder.vp8`        | `video_encoder.vp8`        |             |
 
 ### Test components
 
