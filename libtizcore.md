@@ -13,8 +13,7 @@ This is an implementaton of the OpenMAX IL core API defined in the OpenMAX IL 1.
     OMX_ERRORTYPE OMX_ComponentOfRoleEnum(OMX_STRING compName, OMX_STRING role, OMX_U32 nIndex);
     OMX_ERRORTYPE OMX_RoleOfComponentEnum(OMX_STRING role,  OMX_STRING compName,OMX_IN  OMX_U32 nIndex);
 
-
-The following APIs are not yet implemented (no extensions currently available)
+The following APIs are not yet implemented (no extensions defined yet)
 
     OMX_ERRORTYPE OMX_GetCoreInterface(void ** ppItf, OMX_STRING cExtensionName);
     void OMX_FreeCoreInterface(void * pItf);
