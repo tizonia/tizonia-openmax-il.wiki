@@ -1,4 +1,4 @@
-**[[Home]]** | **[[Tizonia OpenMAX IL]]** | **[[Skema]]** | **[[Implementation Status]]** | **[[RoadMap]]** | **[[Acknowledgements]]**
+**[[Home]]** | **[[Tizonia OpenMAX IL]]** | **[[Skema]]** | **[[Implementation Status]]** | **[[RoadMap]]** | **[[Q&A]]** | **[[Acknowledgements]]**
 
 NOTE: This wiki is work-in-progress.
 
