@@ -12,25 +12,26 @@ checkout of the most recent version of the repo.
 - Builder name : unit-tests
 - Build number : 364
 - Build reason : scheduler
-{  u'branch': u'default',
-   u'changes': [  {  u'at': u'Mon 28 Jan 2013 03:26:41',
-                     u'branch': u'default',
-                     u'comments': u'Use tiz_state_to_str () instead of tiz_fsm_state_to_str () in unit tests',
-                     u'files': [  {  u'name': u'tizcomps/audio_renderer/tests/check_audio_renderer.c'},
-                                  {  u'name': u'tizcomps/file_reader/tests/check_file_reader.c'},
-                                  {  u'name': u'tizcomps/mp3_decoder/tests/check_mp3_decoder.c'},
-                                  {  u'name': u'tizcomps/vp8_decoder/tests/check_vp8_decoder.c'},
-                                  {  u'name': u'tizcomps/yuv_renderer/tests/check_yuv_renderer.c'}],
-                     u'number': 91,
-                     u'project': u"'Tizonia OpenMAX IL'",
-                     u'repository': u'work/tizonia',
-                     u'rev': u'ea4c66098370c3cb59312023f083839948eadd4b',
-                     u'revision': u'ea4c66098370c3cb59312023f083839948eadd4b',
-                     u'when': 1359343601,
-                     u'who': u'Juan A. Rubio <juan.rubio@aratelia.com>'}],
-   u'project': u"'Tizonia OpenMAX IL'",
-   u'repository': u'work/tizonia',
-   u'revision': u'ea4c66098370c3cb59312023f083839948eadd4b'}
+
+	{  u'branch': u'default',
+	   u'changes': [  {  u'at': u'Mon 28 Jan 2013 03:26:41',
+	                     u'branch': u'default',
+	                     u'comments': u'Use tiz_state_to_str () instead of tiz_fsm_state_to_str () in unit tests',
+	                     u'files': [  {  u'name': u'tizcomps/audio_renderer/tests/check_audio_renderer.c'},
+	                                  {  u'name': u'tizcomps/file_reader/tests/check_file_reader.c'},
+	                                  {  u'name': u'tizcomps/mp3_decoder/tests/check_mp3_decoder.c'},
+	                                  {  u'name': u'tizcomps/vp8_decoder/tests/check_vp8_decoder.c'},
+	                                  {  u'name': u'tizcomps/yuv_renderer/tests/check_yuv_renderer.c'}],
+	                     u'number': 91,
+	                     u'project': u"'Tizonia OpenMAX IL'",
+	                     u'repository': u'work/tizonia',
+	                     u'rev': u'ea4c66098370c3cb59312023f083839948eadd4b',
+	                     u'revision': u'ea4c66098370c3cb59312023f083839948eadd4b',
+	                     u'when': 1359343601,
+	                     u'who': u'Juan A. Rubio <juan.rubio<at>aratelia.com>'}],
+	   u'project': u"'Tizonia OpenMAX IL'",
+	   u'repository': u'work/tizonia',
+	   u'revision': u'ea4c66098370c3cb59312023f083839948eadd4b'}
 
 ## Remarks
 
