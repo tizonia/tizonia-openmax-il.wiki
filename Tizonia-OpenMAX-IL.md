@@ -49,3 +49,25 @@ These are typically work in progress components that do not yet include a proces
 | Tizonia test component | `OMX.Aratelia.tizonia.test_component`   | `tizonia_test_component.role1` | Test component to support libtizonia's unit tests |
 |                        |                                         | `tizonia_test_component.role2` |             |
 | IL Core test component | `OMX.Aratelia.ilcore.test_component`    | `default`                      | Test component to support libtizcore's unit tests |
+
+## Example command-line apps
+
+The `examples` directory contains a number (just one for now) of command-line
+programs that perform as IL clients and use the Tizonia OpenMAX IL Core and
+components.
+
+### `tizdec`
+
+This is a simple decoder that can decode mp3's and ivf files (vp8 video only,
+without audio for now) using tunneled OpenMAX IL components.
+
+        $ ./tizdec
+        Tizonia OpenMAX IL decoder version 0.1.0
+        
+        usage: tizdec [-l] [-r] [-c] [-v] [-d] <uri>
+        options:
+        	-l --list-components			Enumerate all OpenMAX IL components
+        	-r --roles-of-comp <component>		Display the roles found in <component>
+        	-c --comps-of-role <role>		Display the components that implement <role>
+        	-d --decode <file_uri>			Decode a mp3 or ivf (vp8) file
+        	-v --version				Display version info
