@@ -25,6 +25,10 @@ The following OpenMAX IL 1.2 components are currently present in the Tizonia rep
 |                       |                                         | `video_reader.binary`     |             |
 |                       |                                         | `image_reader.binary`     |             |
 |                       |                                         | `other_reader.binary`     |             |
+| Binary File Writer    | `OMX.Aratelia.file_writer.binary`       | `audio_writer.binary`     |             |
+|                       |                                         | `video_writer.binary`     |             |
+|                       |                                         | `image_writer.binary`     |             |
+|                       |                                         | `other_writer.binary`     |             |
 | MP3 decoder           | `OMX.Aratelia.audio_decoder.mp3`        | `audio_decoder.mp3`       | Based on [libmad](http://www.underbit.com/products/mad/) |
 | VP8 decoder           | `OMX.Aratelia.video_decoder.vp8`        | `video_decoder.vp8`       | Based on [libvpx](http://www.webmproject.org/code/) |
 | Audio renderer        | `OMX.Aratelia.audio_renderer.pcm`       | `audio_renderer.pcm`      | Based on the [ALSA](http://www.alsa-project.org/main/index.php/Main_Page) |
@@ -34,13 +38,13 @@ The following OpenMAX IL 1.2 components are currently present in the Tizonia rep
 
 #### Skeleton components
 
-These are typically work in progress components that do not yet include a processing function implementation.
+These are work in progress components that do not yet include a processing function implementation.
 
 | Component             | OMX Name                                | Roles                     | Description |
 | --------------------- |---------------------------------------- | ------------------------- | ----------- |
 | Webp encoder          | `OMX.Aratelia.image_encoder.webp`       | `image_encoder.webp`      |             |
 | Webp decoder          | `OMX.Aratelia.image_decoder.webp`       | `image_decoder.webp`      |             |
-| Vp8 encoder           | `OMX.Aratelia.video_encoder.vp8`        | `video_encoder.vp8`        |             |
+| Vp8 encoder           | `OMX.Aratelia.video_encoder.vp8`        | `video_encoder.vp8`       |             |
 
 ### Test components
 
