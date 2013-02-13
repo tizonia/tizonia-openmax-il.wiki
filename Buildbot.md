@@ -10,13 +10,13 @@ checkout of the most recent version of the repo.
 
 ## Build Info
 - Builder name : unit-tests
-- Build number : 402
+- Build number : 411
 - Build reason : The Nightly scheduler named 'unit-tests-nightly' triggered this build
 {  u'branch': u'default'}
 
 ## Remarks
 
-	successful
+	shell_9
 
 
 ## Build Steps
@@ -26,7 +26,7 @@ checkout of the most recent version of the repo.
 ### hg : update
 
 - Mercurial branch : default
-- Got revision : dc58f8d6f5d2cdc51df65e1c969dec3d0b995b6d
+- Got revision : 1fa24246384f4c7db0b7c4ef9b24c35407eefc99
 - started : 	[true]
 - finished : 	[true] 
 - Log file : 	[hg](https://github.com/juanrubio/tizonia-buildbot-logs/blob/master/hg.zip?raw=true)
