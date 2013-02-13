@@ -30,8 +30,9 @@ The following OpenMAX IL 1.2 components are currently present in the Tizonia rep
 |                       |                                         | `image_writer.binary`     |             |
 |                       |                                         | `other_writer.binary`     |             |
 | MP3 decoder           | `OMX.Aratelia.audio_decoder.mp3`        | `audio_decoder.mp3`       | Based on [libmad](http://www.underbit.com/products/mad/) |
+| MP3 encoder           | `OMX.Aratelia.audio_encoder.mp3`        | `audio_encoder.mp3`       | Based on [LAME](http://lame.sourceforge.net/) |
 | VP8 decoder           | `OMX.Aratelia.video_decoder.vp8`        | `video_decoder.vp8`       | Based on [libvpx](http://www.webmproject.org/code/) |
-| Audio renderer        | `OMX.Aratelia.audio_renderer.pcm`       | `audio_renderer.pcm`      | Based on the [ALSA](http://www.alsa-project.org/main/index.php/Main_Page) |
+| Audio renderer        | `OMX.Aratelia.audio_renderer.pcm`       | `audio_renderer.pcm`      | Based on [ALSA](http://www.alsa-project.org/main/index.php/Main_Page) |
 | Video renderer        | `OMX.Aratelia.iv_renderer.yuv.overlay`  | `iv_renderer.yuv.overlay` | Based on [libsdl](http://www.libsdl.org/) |
 
 ### Test components
