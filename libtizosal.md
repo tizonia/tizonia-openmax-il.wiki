@@ -3,7 +3,7 @@
 
 ## An OS abstraction and utility library : 'libtizosal'
 
-`libtizosal` library contains a number of facilities and wrappers that are summarized below.
+`libtizosal` contains a number of facilities and wrappers that are summarized below.
 
 ### `tizosallog.h`
 
@@ -27,13 +27,16 @@ number of threads.
 Non-synchronized priority queue. External synchronisaztion is needed in case it
 needs to be accessed safely from any number of threads.
 
-This internally used in libtizonia to implement in-thread command queues.
+This internally used in `libtizonia` to implement in-thread command queues.
 
 ### `tizosalvector.h`
 
-This is a very thin wrapper
-over[UTArray](http://troydhanson.github.com/uthash/utarray.html) (BSD
-licensed), a dynamic array implementated in C using macros.
+This is a very thin wrapper over
+[UTArray](http://troydhanson.github.com/uthash/utarray.html) (BSD licensed), a
+dynamic array implementated in C using macros.
+
+The source code for UTArray, `utarray.h` is currently distributed with the
+`libtizosal` sources.
 
 ### `tizosalsync.h`
 
