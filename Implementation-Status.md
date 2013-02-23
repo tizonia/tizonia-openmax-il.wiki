@@ -33,7 +33,7 @@ __IL 1.2 removal of OMX_StateInvalid__ is complete.
 
 __IL 1.2 Event Handler updates__, are implemented.
 
-__IL 1.2 ability to cancel pending commands__, i.e. `OMX_ErrorCommandCanceled` etc. from the IL 1.2 section 3.2.2.2 is %50 complete.
+__IL 1.2 ability to cancel pending commands__, i.e. `OMX_ErrorCommandCanceled` etc. from the IL 1.2 section 3.2.2.2 is %80 complete. Cancelation use cases related to buffer sharing are the only ones not supported yet.
 
 __IL 1.2 introduction of tunneled port status in order to eliminate race conditions__ is not implemented yet.
 

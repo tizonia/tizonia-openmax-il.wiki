@@ -55,11 +55,25 @@ These are work in progress components that do not yet include a processing funct
 |                        |                                         | `tizonia_test_component.role2` |             |
 | IL Core test component | `OMX.Aratelia.ilcore.test_component`    | `default`                      | Test component to support libtizcore's unit tests |
 
+### Non-standard components
+
+These are components that do not have a corresponding definition in the
+*Standard Components* chapter of the OpenMAX IL specification. Normally, C
+declarations needed to build these components are found in the
+[OMX_TizoniaExt.h](https://github.com/tizonia/tizonia-openmax-il/tree/master/include/omxil-1.2/OMX_TizoniaExt.h)
+header file.
+
+
+
+| Component              | OMX Name                                | Roles                          | Description |
+| ---------------------- |---------------------------------------- | ------------------------------ | ----------- |
+| Icecast-like HTTP Sink | `OMX.Aratelia.ice_renderer.http`        | `ice_renderer.http`            | This sink can used to implement an http streaming server application |
+
+
 ## Example command-line apps
 
-The `examples` directory contains a number (just one for now) of command-line
-programs that perform as IL clients and use the Tizonia OpenMAX IL Core and
-components.
+The `examples` directory contains a number of command-line programs that
+perform as IL clients and use the Tizonia OpenMAX IL Core and components.
 
 ### `tizdec`
 
@@ -76,3 +90,7 @@ without audio for now) using tunneled OpenMAX IL components.
         	-c --comps-of-role <role>		Display the components that implement <role>
         	-d --decode <file_uri>			Decode a mp3 or ivf (vp8) file
         	-v --version				Display version info
+
+### `tizcaster`
+
+This is a simple http streaming server application, ala icecast (NOT IMPLEMENTED YET).
