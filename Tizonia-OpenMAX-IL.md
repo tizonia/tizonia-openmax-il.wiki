@@ -35,9 +35,7 @@ The following OpenMAX IL 1.2 components are currently present in the Tizonia rep
 | Audio renderer        | `OMX.Aratelia.audio_renderer.pcm`       | `audio_renderer.pcm`      | Based on [ALSA](http://www.alsa-project.org/main/index.php/Main_Page) |
 | Video renderer        | `OMX.Aratelia.iv_renderer.yuv.overlay`  | `iv_renderer.yuv.overlay` | Based on [libsdl](http://www.libsdl.org/) |
 
-### Test components
-
-#### Skeleton components
+### Skeleton components
 
 These are work in progress components that do not yet include a processing function implementation.
 
@@ -62,8 +60,6 @@ These are components that do not have a corresponding definition in the
 declarations needed to build these components are found in the
 [OMX_TizoniaExt.h](https://github.com/tizonia/tizonia-openmax-il/tree/master/include/omxil-1.2/OMX_TizoniaExt.h)
 header file.
-
-
 
 | Component              | OMX Name                                | Roles                          | Description |
 | ---------------------- |---------------------------------------- | ------------------------------ | ----------- |
