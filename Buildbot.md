@@ -10,9 +10,9 @@ checkout of the most recent version of the repo.
 
 ## Build Info
 - Builder name : unit-tests
-- Build number : 413
-- Build reason : The web-page 'force build' button was pressed by '': 
-
+- Build number : 438
+- Build reason : The Nightly scheduler named 'unit-tests-nightly' triggered this build
+{  u'branch': u'default'}
 
 ## Remarks
 
@@ -25,8 +25,8 @@ checkout of the most recent version of the repo.
 
 ### hg : update
 
-- Mercurial branch : None
-- Got revision : 42eed7c9751e02c066200a3ebd0f582eda6fc1e7
+- Mercurial branch : default
+- Got revision : f71589a3a4c9c038df7c25e82094bb7b6e74d5c7
 - started : 	[true]
 - finished : 	[true] 
 - Log file : 	[hg](https://github.com/juanrubio/tizonia-buildbot-logs/blob/master/hg.zip?raw=true)
