@@ -68,13 +68,13 @@ header file.
 
 ## Example command-line apps
 
-The `examples` directory contains a number of command-line programs that
-perform as IL clients and use the Tizonia OpenMAX IL Core and components.
+The `examples` directory contains a number of command-line programs that use
+the Tizonia OpenMAX IL Core and components.
 
 ### `tizdec`
 
-This is a simple decoder that can decode mp3's and ivf files (vp8 video only,
-without audio for now) using tunneled OpenMAX IL components.
+A simple player that can decode mp3s (TODO: and vp8 files) using deep tunneled
+OpenMAX IL components.
 
         $ ./tizdec
         Tizonia OpenMAX IL decoder version 0.1.0
@@ -87,6 +87,6 @@ without audio for now) using tunneled OpenMAX IL components.
         	-d --decode <file_uri>			Decode a mp3 or ivf (vp8) file
         	-v --version				Display version info
 
-### `tizcaster`
+### `tizcast`
 
-This is a simple http streaming server application, ala icecast (NOT IMPLEMENTED YET).
+A simple http streaming server application, ala icecast (NOT IMPLEMENTED YET).
