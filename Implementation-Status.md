@@ -80,7 +80,7 @@ Done.
 #### Ability to cancel pending commands
 
 i.e. `OMX_ErrorCommandCanceled` etc. from IL 1.2 spec, Section 3.2.2.2. The
-implementation of this feature may be considered %80 complete. Cancellation
+implementation of this feature may be considered 80% complete. Cancellation
 use-cases related to Buffer Sharing are the only ones not supported at the time
 of writing (no support for IL Buffer Sharing yet).
 
@@ -97,8 +97,9 @@ during the following scenarios:
 - Port enable and port disable.
 
 Initial support for `OMX_SetConfig (OMX_IndexConfigTunneledPortStatus)` during
-the component transitions above has been added recently. Implementation is in
-progress to add support also during port enable/disable use-cases.
+the component transitions `OMX_StateLoaded` -> `OMX_StateIdle` and
+`OMX_StateIdle` -> `OMX_StateExecuting` has been added recently. Implementation
+is in progress to add support also during port enable/disable.
 
 #### Updated error codes
 
