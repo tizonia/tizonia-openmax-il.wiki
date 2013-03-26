@@ -33,33 +33,17 @@ disabled (default behaviour) on a per-port basis, in a couple of ways:
 
 - Using static configuration via the Tizonia configuration file `tizrc`, e.g:
 
-    OMX.Aratelia.audio_encoder.mp3.preannouncements_disabled.port0 = false
-    OMX.Aratelia.audio_encoder.mp3.preannouncements_disabled.port1 = true
+
+***
+
+``OMX.Aratelia.audio_encoder.mp3.preannouncements_disabled.port0 = false``
+``OMX.Aratelia.audio_encoder.mp3.preannouncements_disabled.port1 = true``
+
+***
 
 - At run-time, using the `OMX_TizoniaIndexParamBufferPreAnnouncementsMode`
   extension defined in
   [OMX_TizoniaExt.h](https://github.com/tizonia/tizonia-openmax-il/blob/master/include/omxil-1.2/OMX_TizoniaExt.h)
-
-    /**
-     * Extension index used to select or deselect the buffer pre-announcements
-     * feature on a particular port.
-     */
-    #define OMX_TizoniaIndexParamBufferPreAnnouncementsMode 0x7F000001
-    
-    /** 
-     * The name of the pre-announcements mode extension.
-     */
-    #define OMX_TIZONIA_INDEX_PARAM_BUFFER_PREANNOUNCEMENTSMODE     \
-      "OMX.Tizonia.index.param.preannouncementsmode"
-    
-    typedef struct OMX_TIZONIA_PARAM_BUFFER_PREANNOUNCEMENTSMODETYPE
-    {
-      OMX_U32 nSize;
-      OMX_VERSIONTYPE nVersion;
-      OMX_U32 nPortIndex;
-      OMX_BOOL bEnabled;
-    } OMX_TIZONIA_PARAM_BUFFER_PREANNOUNCEMENTSMODETYPE;
-
 
 #### Slaving behaviour of port settings (IL 1.2 section 3.5) 
 
