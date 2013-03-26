@@ -56,14 +56,14 @@ These are work in progress components that do not yet include a processing funct
 ### Non-standard components
 
 These are components that do not have a corresponding definition in the
-*Standard Components* chapter of the OpenMAX IL specification. Normally, C
-declarations needed to build these components are found in the
+*Standard Components* section of the OpenMAX IL specification. Normally,
+OpenMAX IL extensions needed to build these components are found in the
 [OMX_TizoniaExt.h](https://github.com/tizonia/tizonia-openmax-il/tree/master/include/omxil-1.2/OMX_TizoniaExt.h)
 header file.
 
 | Component              | OMX Name                                | Roles                          | Description |
 | ---------------------- |---------------------------------------- | ------------------------------ | ----------- |
-| Icecast-like HTTP Sink | `OMX.Aratelia.ice_renderer.http`        | `ice_renderer.http`            | This sink can used to implement an http streaming server application |
+| Icecast-like HTTP Sink | `OMX.Aratelia.ice_renderer.http`        | `ice_renderer.http`            | This sink can used to implement a simple http streaming server application |
 
 
 ## Example command-line apps
@@ -76,17 +76,24 @@ the Tizonia OpenMAX IL Core and components.
 A simple player that can decode mp3s (TODO: and vp8 files) using deep tunneled
 OpenMAX IL components.
 
-        $ ./tizdec
-        Tizonia OpenMAX IL decoder version 0.1.0
-        
-        usage: tizdec [-l] [-r] [-c] [-v] [-d] <uri>
-        options:
-        	-l --list-components			Enumerate all OpenMAX IL components
-        	-r --roles-of-comp <component>		Display the roles found in <component>
-        	-c --comps-of-role <role>		Display the components that implement <role>
-        	-d --decode <file_uri>			Decode a mp3 or ivf (vp8) file
-        	-v --version				Display version info
+    $ ./tizdec
+    
+    Tizonia OpenMAX IL decoder version 0.1.0
+    
+    usage: tizdec [-l] [-r] [-c] [-v] [-d] <file_uri>
+    options:
+    	-l --list-components			Enumerate all OpenMAX IL components
+    	-r --roles-of-comp <component>		Display the roles found in <component>
+    	-c --comps-of-role <role>		Display the components that implement <role>
+    	-d --decode <file_uri>			Decode a mp3 or ivf (vp8) file
+    	-v --version				Display version info
+    
+    Example:
+    	 tizdec -d ~/Music (decodes every supported file in the '~/Music' folder)
+    	    * Press [Ctrl-\] to skip to next song.
+    	    * Press [Ctrl-z] to "pause" the playback (type 'fg' or 'bg' to resume).
+    	    * Press [Ctrl-c] to terminate the decoder.
 
 ### `tizcast`
 
-A simple http streaming server application, ala icecast (NOT IMPLEMENTED YET).
+A simple http streaming server application, ala icecast (TO BE DONE).

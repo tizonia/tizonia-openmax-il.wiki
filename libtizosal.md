@@ -80,3 +80,18 @@ Marc Lehmann and Emanuele Giaquinta.
 
 When building `libtizosal` from sources, the Debian package `libev-dev` is
 required.
+
+### `tizosalmap.h`
+
+Associative array implementation based on the Avl tree library (BSD-like) by
+Sam Rushing. Avl tree library source code is included. The original sources for
+this library code can be found at:
+http://www.nightmare.com/squirl/python-ext/avl/
+
+
+### `tizosalhttp.h`
+
+HTTP parser implementation based on joyent's http-parser library (MIT license)
+available at https://github.com/joyent/http-parser.
+
+
