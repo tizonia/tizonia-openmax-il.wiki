@@ -10,13 +10,13 @@ checkout of the most recent version of the repo.
 
 ## Build Info
 - Builder name : unit-tests
-- Build number : 438
-- Build reason : The Nightly scheduler named 'unit-tests-nightly' triggered this build
-{  u'branch': u'default'}
+- Build number : 526
+- Build reason : The web-page 'force build' button was pressed by '': 
+
 
 ## Remarks
 
-	successful
+	shell_1
 
 
 ## Build Steps
@@ -25,8 +25,8 @@ checkout of the most recent version of the repo.
 
 ### hg : update
 
-- Mercurial branch : default
-- Got revision : f71589a3a4c9c038df7c25e82094bb7b6e74d5c7
+- Mercurial branch : None
+- Got revision : 5cb9136f845b1fb7dbda3238f4159039671e1f53
 - started : 	[true]
 - finished : 	[true] 
 - Log file : 	[hg](https://github.com/juanrubio/tizonia-buildbot-logs/blob/master/hg.zip?raw=true)
@@ -107,3 +107,17 @@ checkout of the most recent version of the repo.
 - started : 	[true]
 - finished : 	[true] 
 - Log file : 	[shell_10](https://github.com/juanrubio/tizonia-buildbot-logs/blob/master/shell_10.zip?raw=true)
+
+
+### shell_11 : '/var/lib/buildbot/slaves/tizonia-slave/ut_yuv_renderer.sh'
+
+- started : 	[true]
+- finished : 	[true] 
+- Log file : 	[shell_11](https://github.com/juanrubio/tizonia-buildbot-logs/blob/master/shell_11.zip?raw=true)
+
+
+### shell_12 : '/var/lib/buildbot/slaves/tizonia-slave/ut_http_renderer.sh'
+
+- started : 	[true]
+- finished : 	[true] 
+- Log file : 	[shell_12](https://github.com/juanrubio/tizonia-buildbot-logs/blob/master/shell_12.zip?raw=true)
