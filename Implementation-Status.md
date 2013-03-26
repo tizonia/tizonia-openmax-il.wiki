@@ -90,18 +90,19 @@ is in progress to add support also during port enable/disable.
 This is (for the most part) implemented.
 
 
-## libtizcore
-
-All the IL Core APIs are implemented except for the IL Core extensions API (see [[libtizcore]]).
-
-
-### Resource Management framework
+## Resource Management framework
 
 *Resource Management* is still work in progress. The implementation of the
  Resource Management framework is complete (the `tizrmd` daemon and
  `libtizrmproxy` client library). The integration of the client library within
  the `libtizonia` base component library is still in progress (e.g. transitions
  to/from `OMX_WaitForResources` are not happening just yet).
+
+
+## libtizcore
+
+All the IL Core APIs are implemented except for the IL Core extensions API (see [[libtizcore]]).
+
 
 ## Skema (test execution framework)
 
