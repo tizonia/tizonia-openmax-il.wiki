@@ -63,7 +63,7 @@ header file.
 
 | Component              | OMX Name                                | Roles                          | Description |
 | ---------------------- |---------------------------------------- | ------------------------------ | ----------- |
-| Icecast-like HTTP Sink | `OMX.Aratelia.ice_renderer.http`        | `ice_renderer.http`            | This sink can used to implement a simple http streaming server application |
+| Icecast-like HTTP Sink | `OMX.Aratelia.ice_renderer.http`        | `ice_renderer.http`            | Work in progress: This sink will be used to implement a simple http streaming server application |
 
 
 ## Example command-line apps
@@ -71,16 +71,14 @@ header file.
 The `examples` directory contains a number of command-line programs that use
 the Tizonia OpenMAX IL Core and components.
 
-### `tizdec`
+### `tizplay`
 
 A simple player that can decode mp3s (TODO: and vp8 files) using deep tunneled
 OpenMAX IL components.
 
-    $ ./tizdec
+    Tizonia OpenMAX IL player version 0.1.0
     
-    Tizonia OpenMAX IL decoder version 0.1.0
-    
-    usage: tizdec [-l] [-r] [-c] [-v] [-d] <file_uri>
+    usage: tizplay [-l] [-r] [-c] [-v] [-d] <file_uri>
     options:
     	-l --list-components			Enumerate all OpenMAX IL components
     	-r --roles-of-comp <component>		Display the roles found in <component>
@@ -89,11 +87,11 @@ OpenMAX IL components.
     	-v --version				Display version info
     
     Example:
-    	 tizdec -d ~/Music (decodes every supported file in the '~/Music' folder)
+    	 tizplay -d ~/Music (decodes every supported file in the '~/Music' folder)
     	    * Press [Ctrl-\] to skip to next song.
-    	    * Press [Ctrl-z] to "pause" the playback (type 'fg' or 'bg' to resume).
-    	    * Press [Ctrl-c] to terminate the decoder.
+    	    * Press [Ctrl-z] to suspend the playback (type 'fg' or 'bg' to resume).
+    	    * Press [Ctrl-c] to terminate the player.
 
 ### `tizcast`
 
-A simple http streaming server application, ala icecast (TO BE DONE).
+A simple streaming server application, ala icecast (TO BE DONE).
