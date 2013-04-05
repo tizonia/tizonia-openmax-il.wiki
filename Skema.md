@@ -71,7 +71,6 @@ OMX_TeardownTunnel
 [juanrubio@gobo] [15:02] [~/work/skema/bin]: ./skema list_suites
 ComponentNameEnum
 ComponentOfRoleEnum
-ILCoreTests
 Mp3Playback
 PcmPlayback
 RoleOfComponentEnum
@@ -86,7 +85,7 @@ To install a tag or suite, simply use the corresponding command. For example:
 [juanrubio@gobo] [15:02] [~/work/skema/bin]: ./skema install_tag OMX_ComponentNameEnum
 ...
 
-[juanrubio@gobo] [15:02] [~/work/skema/bin]: ./skema install_suite compnames
+[juanrubio@gobo] [15:02] [~/work/skema/bin]: ./skema install_suite ComponentNameEnum
 ...
 
 ```
@@ -94,7 +93,22 @@ To install a tag or suite, simply use the corresponding command. For example:
 
 ### Run a suite
 
-Once the tags and suites have been installed, you can run one of the installed suites like this:
+This is the description of the *run_suite* command
+
+```
+[joni@gobo] [15:02] [~/work/skema/bin]: ./skema help run_suite
+Usage: skema run_suite SUITENAME
+
+Options:
+  -h, --help            show this help message and exit
+  -q, --quiet           
+  -o DIR, --output=DIR  Store processed suite output to DIR
+
+Description:
+Run suites
+```
+
+Once the tags and suites have been installed, you can run any of the installed suites like this:
 
 
 ```

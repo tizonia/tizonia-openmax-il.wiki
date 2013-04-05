@@ -10,7 +10,8 @@
 <Suite>
 
   <Case name="Mp3Playback101">
-    <OMX_Init ilcorelib= "/home/user/temp/lib/libtizcore.so"/>
+
+    <OMX_Init />
 
     <OMX_GetHandle name="OMX.Aratelia.file_reader.binary" alias="fr" />
     <OMX_GetHandle name="OMX.Aratelia.audio_renderer.pcm" alias="ar" />
@@ -54,7 +55,7 @@
 
     <OMX_GetContentURI alias="fr" port="0" expect="OMX_ErrorNone"/>
     <OMX_SetContentURI alias="fr"
-                       port="0" uri="/home/user/temp/tizonia_test_media/mp3/lost.mp3"
+                       port="0" uri="/home/joni/temp/tizonia-test-media/mp3/riff_rock.mp3"
                        expect="OMX_ErrorNone"/>
 
     <OMX_SetupTunnel outcomp="fr" outport="0" incomp="ad" inport="0"
@@ -142,15 +143,11 @@
                      peventdata="0"
                      timeout="1"/>
 
-    <OMX_SendCommand comp="ad" cmd="OMX_CommandStateSet"
-                     nparam1="OMX_StateIdle" cmddata="0"
-                     expect="OMX_ErrorNone"/>
-
     <OMX_SendCommand comp="ar" cmd="OMX_CommandStateSet"
                      nparam1="OMX_StateIdle" cmddata="0"
                      expect="OMX_ErrorNone"/>
 
-    <OMX_ExpectEvent comp="fr" evt="OMX_EventCmdComplete"
+    <OMX_ExpectEvent comp="ar" evt="OMX_EventCmdComplete"
                      ndata1="OMX_CommandStateSet"
                      ndata2="OMX_StateIdle"
                      peventdata="0"
@@ -171,6 +168,7 @@
     <OMX_SendCommand comp="fr" cmd="OMX_CommandStateSet"
                      nparam1="OMX_StateLoaded" cmddata="0"
                      expect="OMX_ErrorNone"/>
+
     <OMX_ExpectEvent comp="ar" evt="OMX_EventCmdComplete"
                      ndata1="OMX_CommandStateSet"
                      ndata2="OMX_StateLoaded"
@@ -189,15 +187,17 @@
 
     <OMX_TeardownTunnel outcomp="fr" outport="0" incomp="ad" inport="0"
                         expect="OMX_ErrorNone"/>
-
     <OMX_TeardownTunnel outcomp="ad" outport="1" incomp="ar" inport="0"
                         expect="OMX_ErrorNone"/>
 
     <OMX_FreeHandle alias="ar" />
     <OMX_FreeHandle alias="ad" />
     <OMX_FreeHandle alias="fr" />
+
     <OMX_Deinit />
+
   </Case>
 
 </Suite>
+
 ```
