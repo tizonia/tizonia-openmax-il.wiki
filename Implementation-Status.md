@@ -33,11 +33,10 @@ disabled (default behaviour) on a per-port basis, in a couple of ways:
 
 - Using static configuration via the Tizonia configuration file `tizrc`, e.g:
 
-
-***
-
-``OMX.Aratelia.audio_encoder.mp3.preannouncements_disabled.port0 = false``
-``OMX.Aratelia.audio_encoder.mp3.preannouncements_disabled.port1 = true``
+```
+OMX.Aratelia.audio_encoder.mp3.preannouncements_disabled.port0 = false
+OMX.Aratelia.audio_encoder.mp3.preannouncements_disabled.port1 = true
+```
 
 ***
 
@@ -106,10 +105,10 @@ All the IL Core APIs are implemented except for the IL Core extensions API (see 
 
 ## Skema (test execution framework)
 
-`Skema` currently supports execution of OpenMAX IL graphs of tunnelled
-components. Support for execution of test cases with components in Base profile
-is not implemented yet. Some basic functionality is also still work in progress
-(e.g. proper reporting of failed XML instructions and test steps, etc).
+`Skema` supports execution of OpenMAX IL graphs of tunnelled components.
+
+There is also support for execution of test cases with components with Base
+profile ports, although this feature is still work-in-progress.
 
 
 
