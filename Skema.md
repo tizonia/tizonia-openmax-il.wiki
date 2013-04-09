@@ -22,10 +22,9 @@ The following sections explain the typical workflow
 
 ### Set the LD_LIBRARY_PATH variable
 
-Skema needs to load the Tizonia OpenMAX IL core dynamic library. If Tizonia was
-installed in a non-standard location, then before you run skema make sure you
-set the `LD_LIBRARY_PATH` environment variable to point to the `lib` directory
-where the IL Core library is located. E.g.:
+Skema needs to load the Tizonia OpenMAX IL Core shared library. If Tizonia has
+been installed in a non-standard location, we need to make sure that
+`LD_LIBRARY_PATH` is set before running Skema. E.g.:
 
 ```
 [juanrubio@gobo] [15:02] [~/work/skema/bin]: export LD_LIBRARY_PATH=/home/juanrubio/temp/lib
