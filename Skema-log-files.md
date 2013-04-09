@@ -294,19 +294,19 @@ This is the output produced by Skema after running the `mp3playback` XML suite.
 2013-04-05 02:00:50,272 - INFO : 	[struct_OMX_PARAM_CONTENTURITYPE]
 2013-04-05 02:00:50,272 - INFO : 	[nSize -> '272']
 2013-04-05 02:00:50,273 - INFO : 	[nVersion -> '00000201']
-2013-04-05 02:00:50,273 - INFO : 	[contentURI -> '/home/joni/work/media_old/mp3/fight4u_short.mp3']
+2013-04-05 02:00:50,273 - INFO : 	[contentURI -> '/home/juanrubio/work/media_old/mp3/fight4u_short.mp3']
 2013-04-05 02:00:50,273 - INFO : 
 2013-04-05 02:00:50,273 - INFO : [OMX_GetContentURI -> 'OMX_ErrorNone']
 2013-04-05 02:00:50,274 - INFO : 
 2013-04-05 02:00:50,274 - INFO : 
 2013-04-05 02:00:50,274 - INFO : 
 2013-04-05 02:00:50,274 - INFO : 
-2013-04-05 02:00:50,274 - INFO : [OMX_SetContentURI 'OMX_IndexParamContentURI' 'OMX.Aratelia.file_reader.binary:Port-0' '/home/joni/temp/tizonia-test-media/mp3/riff_rock.mp3']
+2013-04-05 02:00:50,274 - INFO : [OMX_SetContentURI 'OMX_IndexParamContentURI' 'OMX.Aratelia.file_reader.binary:Port-0' '/home/juanrubio/temp/tizonia-test-media/mp3/riff_rock.mp3']
 2013-04-05 02:00:50,275 - INFO : 
 2013-04-05 02:00:50,275 - INFO : 	[struct_OMX_PARAM_CONTENTURITYPE]
 2013-04-05 02:00:50,275 - INFO : 	[nSize -> '272']
 2013-04-05 02:00:50,276 - INFO : 	[nVersion -> '00000201']
-2013-04-05 02:00:50,276 - INFO : 	[contentURI -> '/home/joni/temp/tizonia-test-media/mp3/riff_rock.mp3']
+2013-04-05 02:00:50,276 - INFO : 	[contentURI -> '/home/juanrubio/temp/tizonia-test-media/mp3/riff_rock.mp3']
 2013-04-05 02:00:50,276 - INFO : 
 2013-04-05 02:00:50,276 - INFO : [OMX_SetContentURI -> 'OMX_ErrorNone']
 2013-04-05 02:00:50,277 - INFO : 
@@ -664,7 +664,7 @@ This is the output produced by Skema after running the `mp3playback` XML suite.
 2013-04-05 02:01:43,962 - INFO : [-------------------------------------------------------------------]
 2013-04-05 02:01:43,962 - INFO : 
 2013-04-05 02:01:43,962 - INFO : 
-2013-04-05 02:01:43,962 - INFO : [Log files located in '/home/joni/temp/Mp3Playback']
+2013-04-05 02:01:43,962 - INFO : [Log files located in '/home/juanrubio/temp/Mp3Playback']
 2013-04-05 02:01:43,962 - INFO : 
 
 ```

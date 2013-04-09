@@ -28,7 +28,7 @@ set the `LD_LIBRARY_PATH` environment variable to point to the `lib` directory
 where the IL Core library is located. E.g.:
 
 ```
-[juanrubio@gobo] [15:02] [~/work/skema/bin]: export LD_LIBRARY_PATH=/home/joni/temp/lib
+[juanrubio@gobo] [15:02] [~/work/skema/bin]: export LD_LIBRARY_PATH=/home/juanrubio/temp/lib
 ```
 
 ### Available Skema commands
@@ -114,7 +114,7 @@ or suite, simply use the corresponding command. For example:
 This is the description of the *run_suite* command
 
 ```
-[joni@gobo] [15:02] [~/work/skema/bin]: ./skema help run_suite
+[juanrubio@gobo] [15:02] [~/work/skema/bin]: ./skema help run_suite
 Usage: skema run_suite SUITENAME
 
 Options:

@@ -7,7 +7,7 @@ Tizonia is an experimental implementation of the OpenMAX IL 1.2 provisional spec
 
 The project currently includes a number of libraries written in C or C++, including:
 -  an OpenMAX IL base component library,
--  an implementation of the OpenMAX IL Core, 
+-  an implementation of the OpenMAX IL Core,
 -  an OS abstraction/utility library, 
 -  a resource management framework 
 -  a number of OpenMAX IL components, like an MP3 decoder, a VP8 decoder, and audio and video renderers.
