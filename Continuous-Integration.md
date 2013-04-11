@@ -1,7 +1,7 @@
-**[[Home]]** | **[[Tizonia OpenMAX IL]]** | **[[Skema]]** | **[[Implementation Status]]** | **[[RoadMap]]** | **[[Buildbot]]** | **[[Acknowledgements]]**
+**[[Home]]** | **[[Tizonia OpenMAX IL]]** | **[[Skema]]** | **[[Implementation Status]]** | **[[RoadMap]]** | **[[Continuous Integration]]** | **[[Acknowledgements]]**
 
 Buildbot Results
-----------------
+-------------------
 
 There is a Buildbot instance that runs automated unit tests plus a number of
 other tests suites. At the moment the Buildbot instance is not publicly
