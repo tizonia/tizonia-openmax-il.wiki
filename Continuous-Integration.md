@@ -18,8 +18,53 @@ checkout of the most recent version of the repo.
 
 ## Build Info
 - Builder name : unit-tests
-- Build number : 569
+- Build number : 586
 - Build reason : scheduler
+{  u'branch': u'default',
+   u'changes': [  {  u'at': u'Mon 15 Apr 2013 13:02:06',
+                     u'branch': u'default',
+                     u'comments': u'Renamed structs mp3dprc and mp3eprc.',
+                     u'files': [  {  u'name': u'tizcomps/mp3_decoder/src/mp3d.c'},
+                                  {  u'name': u'tizcomps/mp3_decoder/src/mp3dprc.c'},
+                                  {  u'name': u'tizcomps/mp3_decoder/src/mp3dprc.h'},
+                                  {  u'name': u'tizcomps/mp3_decoder/src/mp3dprc_decls.h'},
+                                  {  u'name': u'tizcomps/mp3_encoder/src/mp3e.c'},
+                                  {  u'name': u'tizcomps/mp3_encoder/src/mp3eprc.c'},
+                                  {  u'name': u'tizcomps/mp3_encoder/src/mp3eprc.h'},
+                                  {  u'name': u'tizcomps/mp3_encoder/src/mp3eprc_decls.h'}],
+                     u'number': 221,
+                     u'project': u"'Tizonia OpenMAX IL'",
+                     u'repository': u'work/tizonia',
+                     u'rev': u'b54f0d6cd23438851e858a161fc395e4c5d48d59',
+                     u'revision': u'b54f0d6cd23438851e858a161fc395e4c5d48d59',
+                     u'when': 1366027326,
+                     u'who': u'Juan A. Rubio <jarubio2001@gmail.com>'},
+                  {  u'at': u'Mon 15 Apr 2013 13:02:06',
+                     u'branch': u'default',
+                     u'comments': u'Renamed structs frprc and fwprc.',
+                     u'files': [  {  u'name': u'tizcomps/file_reader/src/fr.c'},
+                                  {  u'name': u'tizcomps/file_reader/src/frcfgport.c'},
+                                  {  u'name': u'tizcomps/file_reader/src/frcfgport.h'},
+                                  {  u'name': u'tizcomps/file_reader/src/frprc.c'},
+                                  {  u'name': u'tizcomps/file_reader/src/frprc.h'},
+                                  {  u'name': u'tizcomps/file_reader/src/frprc_decls.h'},
+                                  {  u'name': u'tizcomps/file_writer/src/fw.c'},
+                                  {  u'name': u'tizcomps/file_writer/src/fwcfgport.c'},
+                                  {  u'name': u'tizcomps/file_writer/src/fwcfgport.h'},
+                                  {  u'name': u'tizcomps/file_writer/src/fwprc.c'},
+                                  {  u'name': u'tizcomps/file_writer/src/fwprc.h'},
+                                  {  u'name': u'tizcomps/file_writer/src/fwprc_decls.h'},
+                                  {  u'name': u'tizcomps/templates/source/src/frprc.c'}],
+                     u'number': 222,
+                     u'project': u"'Tizonia OpenMAX IL'",
+                     u'repository': u'work/tizonia',
+                     u'rev': u'74f915f297cc26d71726b0a6b180fbaf7c7dd16f',
+                     u'revision': u'74f915f297cc26d71726b0a6b180fbaf7c7dd16f',
+                     u'when': 1366027326,
+                     u'who': u'Juan A. Rubio <jarubio2001@gmail.com>'}],
+   u'project': u"'Tizonia OpenMAX IL'",
+   u'repository': u'work/tizonia',
+   u'revision': u'74f915f297cc26d71726b0a6b180fbaf7c7dd16f'}
 
 ## Remarks
 
@@ -33,7 +78,7 @@ checkout of the most recent version of the repo.
 ### hg : update
 
 - Mercurial branch : default
-- Got revision : 553337cfd537240cf16df32130b9ad3a941e1c33
+- Got revision : 74f915f297cc26d71726b0a6b180fbaf7c7dd16f
 - started : 	[true]
 - finished : 	[true] 
 - Log file : 	[hg](https://github.com/juanrubio/tizonia-buildbot-logs/blob/master/hg.zip?raw=true)
