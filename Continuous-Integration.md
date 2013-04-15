@@ -5,7 +5,7 @@ Continuous Integration
 
 ## Travis CI
 There are hooks setup in the 'tizonia-openmax-il' repo for the travis-ci.org continuous integration service.
-- The project page is : https://travis-ci.org/tizonia/tizonia-openmax-il/
+- [![Build Status](https://travis-ci.org/tizonia/tizonia-openmax-il.png)](https://travis-ci.org/tizonia/tizonia-openmax-il)
 - travis-ci.org uses 32-bit Ubuntu Linux 12.04 (server edition).
 - Currently the project is only built in travis. No tests are run due to travis-ci recommendation of limiting runs to 10-15 min.
 
