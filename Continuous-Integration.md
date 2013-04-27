@@ -5,7 +5,7 @@ Continuous Integration
 
 ## Travis CI
 There are hooks setup in the 'tizonia-openmax-il' repo for the travis-ci.org continuous integration service.
-- [![Build Status](https://travis-ci.org/tizonia/tizonia-openmax-il.png)](https://travis-ci.org/tizonia/tizonia-openmax-il)
+- The project page is : https://travis-ci.org/tizonia/tizonia-openmax-il/
 - travis-ci.org uses 32-bit Ubuntu Linux 12.04 (server edition).
 - Currently the project is only built in travis. No tests are run due to travis-ci recommendation of limiting runs to 10-15 min.
 
@@ -18,8 +18,9 @@ checkout of the most recent version of the repo.
 
 ## Build Info
 - Builder name : unit-tests
-- Build number : 586
-- Build reason : scheduler
+- Build number : 622
+- Build reason : The Nightly scheduler named 'unit-tests-nightly' triggered this build
+{  u'branch': u'default'}
 
 ## Remarks
 
@@ -33,7 +34,7 @@ checkout of the most recent version of the repo.
 ### hg : update
 
 - Mercurial branch : default
-- Got revision : 74f915f297cc26d71726b0a6b180fbaf7c7dd16f
+- Got revision : 3c2e878d1e47375c2d5e3ea435325d2f6d5057ee
 - started : 	[true]
 - finished : 	[true] 
 - Log file : 	[hg](https://github.com/juanrubio/tizonia-buildbot-logs/blob/master/hg.zip?raw=true)
