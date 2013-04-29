@@ -141,31 +141,3 @@ directory under `$HOME/.local/share/skema/results/`
 
 An example of Skema log file can be found [here](Skema log files)
 
-
-### Known issues
-
-While running skema suites under Ubuntu 12.04 (Python 2.7.3), the Python
-interpreter sometimes segfaults during the cleanup phase, something like this:
-
-```
-     Program received signal SIGSEGV, Segmentation fault.
-     0x0000000000568af8 in visit_decref ()
-     (gdb) bt
-     #0  0x0000000000568af8 in visit_decref ()
-     #1  0x0000000000567376 in dict_traverse.18311 ()
-     #2  0x0000000000543015 in collect.48496 ()
-     #3  0x00000000004aedf0 in Py_Finalize ()
-     #4  0x00000000004af358 in Py_Exit ()
-     #5  0x00000000004af42a in handle_system_exit.42667 ()
-     #6  0x00000000004a93fa in PyRun_SimpleFileExFlags ()
-     #7  0x00000000004aa8bd in Py_Main ()
-     #8  0x00007ffff68df76d in __libc_start_main (main=0x41b980 <main>, argc=4, ubp_av=0x7fffffffe278, init=<optimised out>, fini=<optimised out>, rtld_fini=<optimised out>, stack_end=0x7fffffffe268)
-         at libc-start.c:226
-     #9  0x000000000041b9b1 in _start ()
-```
-
-There seems to be a bug open in Launchpad that refers to this issue (see
-[python2.7 crashed with SIGSEGV in visit_decref()](https://bugs.launchpad.net/ubuntu/+source/python2.7/+bug/1061968))
-
-This seems to be an Ubuntu-specific issue as I can't reproduce it in other
-Linux distros like Linux Mint 14.
