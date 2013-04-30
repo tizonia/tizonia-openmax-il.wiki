@@ -2,7 +2,7 @@
 
 ## Skema test execution framework - An introduction
 
-Skema is a test execution framework that lets you define and run OpenMAX IL *test suites* using an easy-to-program XML syntax like [this](Mp3Playback101).
+Skema is a test execution framework that lets you define and run OpenMAX IL *test suites* using an easy-to-program XML syntax like [this](Mp3Playback101):
 
 ```
 <Suite>
@@ -15,7 +15,7 @@ Skema is a test execution framework that lets you define and run OpenMAX IL *tes
     <OMX_GetHandle name="OMX.Aratelia.audio_renderer.pcm" alias="ar" />
     <OMX_GetHandle name="OMX.Aratelia.audio_decoder.mp3" alias="ad" />
 
-    <!-- More stuff... />
+    <!-- Some more stuff... -->
 
     <OMX_FreeHandle alias="ar" />
     <OMX_FreeHandle alias="ad" />
