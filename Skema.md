@@ -2,7 +2,31 @@
 
 ## Skema test execution framework - An introduction
 
-Skema is a test execution framework that lets you define and run OpenMAX IL tests *suites* using an easy-to-program XML syntax like [this](Mp3Playback101).
+Skema is a test execution framework that lets you define and run OpenMAX IL *test suites* using an easy-to-program XML syntax like [this](Mp3Playback101).
+
+```
+<Suite>
+
+  <Case name="Mp3Playback101">
+
+    <OMX_Init />
+
+    <OMX_GetHandle name="OMX.Aratelia.file_reader.binary" alias="fr" />
+    <OMX_GetHandle name="OMX.Aratelia.audio_renderer.pcm" alias="ar" />
+    <OMX_GetHandle name="OMX.Aratelia.audio_decoder.mp3" alias="ad" />
+
+    <!-- More stuff... />
+
+    <OMX_FreeHandle alias="ar" />
+    <OMX_FreeHandle alias="ad" />
+    <OMX_FreeHandle alias="fr" />
+
+    <OMX_Deinit />
+
+  </Case>
+
+</Suite>
+```
 
 In Skema, a **suite** is a python module that has an associated XML script. The python module simply contains a small number of Python code needed by Skema to locate and execute the XML-based script. The associated XML script is the really important bit. It is used to **describe tests cases and the OpenMAX IL operations that will be executed in each test case**. For instance, in order to define a new test suite with a number of mp3 playback test cases, a  [Mp3Playback.xml](https://github.com/tizonia/skema/tree/master/skema/suites/Mp3Playback.xml) and a [Mp3Playback.py](https://github.com/tizonia/skema/tree/master/skema/suites/Mp3Playback.py) files would be produced.
 
