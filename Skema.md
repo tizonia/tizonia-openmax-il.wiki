@@ -28,15 +28,15 @@ Skema is a test execution framework that lets you define and run OpenMAX IL *tes
 </Suite>
 ```
 
-In Skema, a **suite** is a python module that has an associated XML script. The python module simply contains a small number of Python code needed by Skema to locate and execute the XML-based script. The associated XML script is the really important bit. It is used to **describe tests cases and the OpenMAX IL operations that will be executed in each test case**. For instance, in order to define a new test suite with a number of mp3 playback test cases, a  [Mp3Playback.xml](https://github.com/tizonia/skema/tree/master/skema/suites/Mp3Playback.xml) and a [Mp3Playback.py](https://github.com/tizonia/skema/tree/master/skema/suites/Mp3Playback.py) files would be produced.
+In Skema, a **suite** is a python module (e.g. `Vp8Playback.py`) that has an associated XML script (`Vp8Playback.xml`). The python module simply contains a small amount of Python code needed by Skema to locate and execute the XML-based script. The associated XML script is the really important bit. It is used to **describe tests cases and the OpenMAX IL operations that will be executed in each test case**. For instance, in order to define a new test suite with a number of mp3 playback test cases, a  [Mp3Playback.xml](https://github.com/tizonia/skema/tree/master/skema/suites/Mp3Playback.xml) and a [Mp3Playback.py](https://github.com/tizonia/skema/tree/master/skema/suites/Mp3Playback.py) files would be produced.
 
-Skema suites are placed under the [skema/skema/suites](https://github.com/tizonia/skema/tree/master/skema/suites) folder in Skema's repository. Whenever a XML suite is loaded and parsed, Skema **sequentially executes** each of the XML tags found in the script.
+Skema suites are placed under the [skema/skema/suites](https://github.com/tizonia/skema/tree/master/skema/suites) folder in Skema's repository. Whenever a XML suite is loaded and parsed, Skema **sequentially executes** each of the XML tags found in the XML script.
 
 The *execution* of the XML tags is possible because each tag is automatically associated to a special Python module of the same name. Skema tries and loads these special *'XML tag'* python modules from the [skema/skema/tags](https://github.com/tizonia/skema/tree/master/skema/tags) folder in Skema's repository. An example of Skema XML tag is **OMX_SendCommand**. This is defined in [OMX_SendCommand.py](https://github.com/tizonia/skema/blob/master/skema/tags/OMX_SendCommand.py). When the
 
     <OMX_SetupTunnel outcomp="fr" outport="0" incomp="ad" inport="0" expect="OMX_ErrorNone"/> 
 
-tag is parsed, the corresponding Python module `OMX_SendCommand.py` is loaded and interpreted. *Tag* modules use the [Ctypes](http://docs.python.org/2/library/ctypes.html)-based [omxil12.py](https://github.com/tizonia/skema/blob/master/skema/omxil12.py) library, to dynamically load the IL Core and access the IL API from the convenience of a Python wrapper. This enables Skema to act as an IL Client that loads and drives any of the OpenMAX IL components accessible to the IL Core.
+tag is parsed, the corresponding Python module `OMX_SendCommand.py` is loaded and interpreted. *Tag* modules use the [Ctypes](http://docs.python.org/2/library/ctypes.html)-based [omxil12.py](https://github.com/tizonia/skema/blob/master/skema/omxil12.py) module, to load the IL Core and access the IL API from the convenience of Python. This enables Skema to act as an IL Client that loads and drives any of the OpenMAX IL components accessible to the IL Core.
 
 ## How to install Skema
 For now, the recommended way to try Tizonia and Skema is use the [download tool](http://tizonia.org/download/index.html).
