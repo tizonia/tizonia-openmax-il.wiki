@@ -57,13 +57,14 @@ These are work in progress components that do not yet include a processing funct
 
 These are components that do not have a corresponding definition in the
 *Standard Components* section of the OpenMAX IL specification. Normally,
-OpenMAX IL extensions needed to build these components are found in the
+OpenMAX IL extensions are needed to build and run these components. The
+extension can be found in the
 [OMX_TizoniaExt.h](https://github.com/tizonia/tizonia-openmax-il/tree/master/include/omxil-1.2/OMX_TizoniaExt.h)
 header file.
 
 | Component              | OMX Name                                | Roles                          | Description |
 | ---------------------- |---------------------------------------- | ------------------------------ | ----------- |
-| Icecast-like HTTP Sink | `OMX.Aratelia.ice_renderer.http`        | `ice_renderer.http`            | Work in progress: This sink will be used to implement a simple http streaming server application |
+| Icecast-like HTTP Sink | `OMX.Aratelia.ice_renderer.http`        | `ice_renderer.http`            | WORK IN PROGRESS: This sink will be used to implement a simple http streaming server application |
 
 
 ## Example command-line apps
@@ -73,25 +74,27 @@ the Tizonia OpenMAX IL Core and components.
 
 ### `tizplay`
 
-A simple player that can decode mp3s (TODO: and vp8 files) using deep tunneled
-OpenMAX IL components.
+A simple player that can play mp3s (TODO: VP8s) using deep tunneled OpenMAX IL
+components.
 
     Tizonia OpenMAX IL player version 0.1.0
     
-    usage: tizplay [-l] [-r] [-c] [-v] [-d] <file_uri>
+    usage: tizplay [-l] [-r] [-c] [-v] [-h] [FILE]
     options:
-    	-l --list-components			Enumerate all OpenMAX IL components
-    	-r --roles-of-comp <component>		Display the roles found in <component>
-    	-c --comps-of-role <role>		Display the components that implement <role>
-    	-d --decode <file_uri>			Decode a mp3 or ivf (vp8) file
-    	-v --version				Display version info
+    	-l --list-components				Enumerate all OpenMAX IL components.
+    	-r --roles-of-comp <component>		Display the roles found in <component>.
+    	-c --comps-of-role <role>			Display the components that implement <role>.
+    	-v --version						Display version info.
+    	-h --help							Display help.
     
     Example:
-    	 tizplay -d ~/Music (decodes every supported file in the '~/Music' folder)
-    	    * Press [Ctrl-\] to skip to next song.
-    	    * Press [Ctrl-z] to suspend the playback (type 'fg' or 'bg' to resume).
-    	    * Press [Ctrl-c] to terminate the player.
+    	 tizplay ~/Music (decodes every supported file in the '~/Music' folder)
+    	    * Press [p] to skip to previous file.
+    	    * Press [n] to skip to next file.
+    	    * Press [SPACE] to pause playback.
+    	    * Press [q] to quit.
+    	    * Press [Ctrl-c] to terminate the player at any time.
 
 ### `tizcast`
 
-A simple streaming server application, ala icecast (TO BE DONE).
+A simple media streaming server application, ala icecast (TO BE DONE).
