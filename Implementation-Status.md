@@ -31,7 +31,8 @@ This feature is implemented. In addition to the mandatory behaviour specified
 in the provisional standard, dynamic buffer allocation can be enabled or
 disabled (default behaviour) on a per-port basis, in a couple of ways:
 
-- Using static configuration via the Tizonia configuration file `tizrc`, e.g:
+- Using static configuration via the Tizonia configuration file `tizonia.conf`,
+  e.g:
 
 ```
 OMX.Aratelia.audio_encoder.mp3.preannouncements_disabled.port0 = false

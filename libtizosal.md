@@ -63,7 +63,7 @@ other utilities.
 ### `tizosalrc.h`
 
 Configuration file parsing utilities. Utilities to obtain static configuration
-information from the various `tizrc` config files, the Tizonia configuration
+information from the various `tizonia.conf` files, the Tizonia configuration
 scripts.
 
 ### `tizosalsoa.h`
