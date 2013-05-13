@@ -78,23 +78,23 @@ A simple player that can currently reproduce or stream mp3s using OpenMAX IL pip
 
     Tizonia OpenMAX IL player version 0.1.0
     
-    usage: tizplay [-l] [-r] [-c] [-v] [-h] [FILE]
+    usage: tplay [-l] [-r] [-c] [-v] [-h] [FILE]
     options:
-    	-l --list-components			Enumerate all OpenMAX IL components.
+    	-l --list-components				Enumerate all OpenMAX IL components.
     	-r --roles-of-comp <component>		Display the roles found in <component>.
-    	-c --comps-of-role <role>		Display the components that implement <role>.
-    	-s --stream				Stream media on port 8010.
-    	-v --version				Display version info.
-    	-h --help				Display help.
+    	-c --comps-of-role <role>			Display the components that implement <role>.
+    	-s --stream						Stream media on port 8010.
+    	-v --version						Display version info.
+    	-h --help							Display help.
     
     Examples:
-    	 tizplay ~/Music (decodes every supported file in the '~/Music' folder)
+    	 tplay ~/Music (decodes every supported file in the '~/Music' folder)
     	    * Press [p] to skip to previous file.
     	    * Press [n] to skip to next file.
     	    * Press [SPACE] to pause playback.
     	    * Press [q] to quit.
     	    * Press [Ctrl-c] to terminate the player at any time.
     
-    	 tizplay -s ~/Music (streams via HTTP on port 8010 every supported file in the '~/Music' folder)
+    	 tplay -s ~/Music (streams via HTTP on port 8010 every supported file in the '~/Music' folder)
     	    * Press [q] to quit.
     	    * Press [Ctrl-c] to terminate the player at any time.
