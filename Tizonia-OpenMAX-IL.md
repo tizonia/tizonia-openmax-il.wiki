@@ -15,7 +15,7 @@ Tizonia OpenMAX IL contains a number of modules/libraries:
 
 ## Tizonia OpenMAX IL components
 
-The following OpenMAX IL 1.2 components are currently present in the Tizonia repositories, under the [tizcomps](https://github.com/tizonia/tizonia-openmax-il/tree/master/tizcomps) folder.
+The following OpenMAX IL 1.2 components are currently present in the Tizonia repositories, under the [plugins](https://github.com/tizonia/tizonia-openmax-il/tree/master/plugins) folder.
 
 ### Working components (with varying levels of quality)
 
@@ -78,12 +78,12 @@ A simple player that can currently reproduce or stream mp3s using OpenMAX IL pip
 
     Tizonia OpenMAX IL player version 0.1.0
     
-    usage: tplay [-l] [-r] [-c] [-v] [-h] [FILE]
+    usage: tplay [-l] [-r] [-c] [-s] [-v] [-h] [FILE]
     options:
     	-l --list-components				Enumerate all OpenMAX IL components.
     	-r --roles-of-comp <component>		Display the roles found in <component>.
     	-c --comps-of-role <role>			Display the components that implement <role>.
-    	-s --stream						Stream media on port 8010.
+    	-s --stream						Stream mp3 media on port 8010.
     	-v --version						Display version info.
     	-h --help							Display help.
     
@@ -95,6 +95,6 @@ A simple player that can currently reproduce or stream mp3s using OpenMAX IL pip
     	    * Press [q] to quit.
     	    * Press [Ctrl-c] to terminate the player at any time.
     
-    	 tplay -s ~/Music (streams via HTTP on port 8010 every supported file in the '~/Music' folder)
+    	 tplay -s ~/Music (streams via HTTP on port 8010 every mp3 file in the '~/Music' folder)
     	    * Press [q] to quit.
     	    * Press [Ctrl-c] to terminate the player at any time.
