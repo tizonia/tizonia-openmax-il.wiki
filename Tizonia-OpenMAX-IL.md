@@ -75,7 +75,7 @@ These arework in progress components that do not yet include a processing functi
 
 ## `tplay`
 
-A command line application that reproduces or streams a number of audio formats using graphs of OpenMAX IL tunneled components.
+A command line application that reproduces or streams a number of audio formats using graphs of tunneled OpenMAX IL components.
 
     Tizonia OpenMAX IL player version 0.1.0
     
