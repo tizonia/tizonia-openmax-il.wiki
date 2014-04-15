@@ -79,23 +79,30 @@ A command line application that reproduces or streams a number of audio formats 
 
     Tizonia OpenMAX IL player version 0.1.0
     
-    usage: tplay [-c] [-d] [-h] [-l] [-p port] [-r] [-s] [--shuffle] [-v] [FILE/DIR]
+    usage: tplay [-c role] [-d] [-h] [-l] [-p port] [-r component] [-s] [--shuffle] 
+    	     [--sampling-rates=command-separated-list] [--station-name=string] [-v] [FILE/DIR]
     options:
     	-c --comps-of-role <role>		Display the components that implement <role>.
     	-d --daemon					Run in the background.
     	-h --help						Display help.
     	-l --list-components			Enumerate all OpenMAX IL components.
-    	-p --port						Port to be used for http streaming.
+    	-p --port						Port to be used for http streaming. Default: 8010.
     	-r --roles-of-comp <component>	Display the roles found in <component>.
     	-R --recurse					Recursively process DIR.
+    	   --sampling-rates			A list of sampling rates that will be
+    									allowed in the playlist (http streaming only). Default: any.
     	   --shuffle					Shuffle the playlist.
-    	-s --stream					Stream media via http. Default port is 8010.
+    	   --station-name				SHOUTcast/ICEcast station name (http streaming only).
+    	-s --stream					Stream media via http using the
+    									SHOUTcast/ICEcast protocol.
     	-v --version					Display version info.
     
     Examples:
-    	 tplay ~/Music (decodes every supported file in the '~/Music' directory)
-    	    * Currently supported formats for playback:
-    	      * mp3, flac (.flac, .ogg, .oga), opus (.ogg, .oga).
+    	 tplay ~/Music
+    
+    	    * Decodes every supported file in the '~/Music' directory)
+    	    * File formats currently supported for playback:
+    	      * mp3, flac (.flac, .ogg, .oga), opus (.opus, .ogg, .oga), vorbis (.ogg, .oga).
     	    * Key bindings:
     	      * [p] skip to previous file.
     	      * [n] skip to next file.
@@ -105,8 +112,16 @@ A command line application that reproduces or streams a number of audio formats 
     	      * [q] quit.
     	      * [Ctrl-c] terminate the application at any time.
     
-    	 tplay -p 8011 -s ~/Music (streams every supported file in the '~/Music' directory)
-    	    * Currently supported formats for streaming: mp3.
+    	 tplay --sampling-rates=44100,48000 -p 8011 -s ~/Music
+    
+    	    * This streams files from the '~/Music' folder.
+    	    * File formats currently supported for streaming: mp3.
+    	    * Sampling rates other than [44100,4800] are ignored.
+    	    * NOTE: Non-CBR mp3s are also currently ignored.
     	    * Key bindings:
     	      * [q] quit.
     	      * [Ctrl-c] terminate the application at any time.
+    
+    Debug Info:
+    	    * Boost [1_54]
+    	    * TagLib [1.9.1]
