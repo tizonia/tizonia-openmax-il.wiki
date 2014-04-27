@@ -54,6 +54,7 @@ header file.
 | FLAC decoder           | `OMX.Aratelia.audio_decoder.flac`       | `audio_decoder.flac`           | Based on [libflac](http://xiph.org/flac/) |
 | OGG demuxer            | `OMX.Aratelia.container_demuxer.ogg`    | `container_demuxer.ogg`        | Based on [liboggz](http://www.xiph.org/oggz/) |
 | ICEcast-like HTTP Sink | `OMX.Aratelia.ice_renderer.http`        | `ice_renderer.http`            | Implements a simple http streaming server |
+| Mp3 metadata eraser    | `OMX.Aratelia.audio_metadata_eraser.mp3`| `audio_metadata_eraser.mp3`    | Based on [libmpg123](http://www.mpg123.de/api/) Implements a simple source that reads mp3s and "wipes" its metadata info on the fly (useful in the ICE/SHOUTcast streaming use case) |
 
 ### In-progress components
 
@@ -77,25 +78,34 @@ These arework in progress components that do not yet include a processing functi
 
 A command line application that reproduces or streams a number of audio formats using graphs of tunneled OpenMAX IL components.
 
+    $ tplay -h
     Tizonia OpenMAX IL player version 0.1.0
     
-    usage: tplay [-c role] [-d] [-h] [-l] [-p port] [-r component] [-s] [--shuffle] 
-    	     [--sampling-rates=command-separated-list] [--station-name=string] [-v] [FILE/DIR]
+    usage: tplay [-c role] [-d] [-h] [-l] [-v]
+    	     [-p port] [-r component] [-s]
+    	     [--shuffle]
+    	     [--bitrate-modes=comma-separated-list]
+    	     [--sampling-rates=comma-separated-list]
+    	     [--station-name=string]
+    	     [--station-genre=string]
+    	     <FILE/DIR>
     options:
-    	-c --comps-of-role <role>		Display the components that implement <role>.
-    	-d --daemon					Run in the background.
-    	-h --help						Display help.
-    	-l --list-components			Enumerate all OpenMAX IL components.
-    	-p --port						Port to be used for http streaming. Default: 8010.
-    	-r --roles-of-comp <component>	Display the roles found in <component>.
-    	-R --recurse					Recursively process DIR.
-    	   --sampling-rates			A list of sampling rates that will be
-    									allowed in the playlist (http streaming only). Default: any.
-    	   --shuffle					Shuffle the playlist.
-    	   --station-name				SHOUTcast/ICEcast station name (http streaming only).
-    	-s --stream					Stream media via http using the
-    									SHOUTcast/ICEcast protocol.
-    	-v --version					Display version info.
+    	-c --comps-of-role <role>			Display the components that implement <role>.
+    	-d --daemon						Run in the background.
+    	-h --help							Display help.
+    	-l --list-components				Enumerate all OpenMAX IL components.
+    	-p --port							Port to be used for http streaming. Default: 8010.
+    	-r --roles-of-comp <component>		Display the roles found in <component>.
+    	-R --recurse						Recursively process DIR.
+    	   --bitrate-modes					A list of bitrate types (CBR, VBR) that will be
+    										allowed in the playlist (http streaming only). Default: any.
+    	   --sampling-rates				A list of sampling rates that will be
+    										allowed in the playlist (http streaming only). Default: any.
+    	   --shuffle						Shuffle the playlist.
+    	   --station-genre					SHOUTcast/ICEcast station genre (http streaming only).
+    	   --station-name					SHOUTcast/ICEcast station name (http streaming only).
+    	-s --stream						Stream media via http using the SHOUTcast/ICEcast protocol.
+    	-v --version						Display version info.
     
     Examples:
     	 tplay ~/Music
@@ -114,10 +124,9 @@ A command line application that reproduces or streams a number of audio formats 
     
     	 tplay --sampling-rates=44100,48000 -p 8011 -s ~/Music
     
-    	    * This streams files from the '~/Music' folder.
+    	    * This streams files from the '~/Music' directory.
     	    * File formats currently supported for streaming: mp3.
     	    * Sampling rates other than [44100,4800] are ignored.
-    	    * NOTE: Non-CBR mp3s are also currently ignored.
     	    * Key bindings:
     	      * [q] quit.
     	      * [Ctrl-c] terminate the application at any time.
