@@ -34,15 +34,15 @@ Skema suites are placed under the [skema/skema/suites](https://github.com/tizoni
 
 The *execution* of the XML tags is possible because each tag is automatically associated to a special Python module of the same name. Skema tries and loads these special *'XML tag'* python modules from the [skema/skema/tags](https://github.com/tizonia/skema/tree/master/skema/tags) folder in Skema's repository. An example of Skema XML tag is **OMX_SendCommand**. This is defined in [OMX_SendCommand.py](https://github.com/tizonia/skema/blob/master/skema/tags/OMX_SendCommand.py). When the
 
-    <OMX_SetupTunnel outcomp="fr" outport="0" incomp="ad" inport="0" expect="OMX_ErrorNone"/> 
+    <OMX_SetupTunnel outcomp="fr" outport="0" incomp="ad" inport="0" expect="OMX_ErrorNone"/>
 
 tag is parsed, the corresponding Python module `OMX_SendCommand.py` is loaded and interpreted. *Tag* modules use the [Ctypes](http://docs.python.org/2/library/ctypes.html)-based [omxil12.py](https://github.com/tizonia/skema/blob/master/skema/omxil12.py) module, to load the IL Core and access the IL API from the convenience of Python. This enables Skema to act as an IL Client that loads and drives any of the OpenMAX IL components accessible to the IL Core.
 
 ## How to install Skema
-For now, the recommended way to try Tizonia and Skema is use the [download tool](http://tizonia.org/download/index.html).
+Simply clone the repository, and run skema from the bin folder..
 
 ## How to run Skema
-The following sections explain the typical workflow 
+The following sections explain the typical workflow
 
 ### Set the LD_LIBRARY_PATH variable
 
@@ -132,6 +132,13 @@ or suite, simply use the corresponding command. For example:
 
 ```
 
+The `bin` directory contains a convenience script to re-install all suites and tags in one go.
+
+```
+./skema-reinstall-all
+
+```
+
 ### Run a suite
 
 This is the description of the *run_suite* command
@@ -142,7 +149,7 @@ Usage: skema run_suite SUITENAME
 
 Options:
   -h, --help            show this help message and exit
-  -q, --quiet           
+  -q, --quiet
   -o DIR, --output=DIR  Store processed suite output to DIR
 
 Description:
