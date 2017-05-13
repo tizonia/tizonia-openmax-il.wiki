@@ -170,7 +170,7 @@ installed suites for example like this:
 If you didn't use the `-o` flag, Skema's output logs will be placed in a
 directory under `$HOME/.local/share/skema/results/`
 
-An example of Skema log file can be found here: [[Skema-log-files.md]]
+An example of Skema log file can be found here: [Skema-log-files.md](Skema-log-files)
 
 ### Tips
 
