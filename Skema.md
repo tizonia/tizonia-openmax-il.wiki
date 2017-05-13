@@ -167,8 +167,20 @@ installed suites for example like this:
 
 ### Suite execution results
 
-If you didn't use the `-o` flag, Skema output logs will be placed in a
+If you didn't use the `-o` flag, Skema's output logs will be placed in a
 directory under `$HOME/.local/share/skema/results/`
 
-An example of Skema log file can be found [here](Skema log files)
+An example of Skema log file can be found here: [[Skema-log-files.md]]
+
+### Tips
+
+If in addition, you also want to see the debug output of the Tizonia OpenMAX IL
+plugins during the execution of the test, make sure you export the following
+environment variable in the shell where the Skema suite is being run:
+
+```
+export TIZONIA_CORE_STARTS_LOG=1
+
+```
+
 
