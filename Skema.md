@@ -174,13 +174,26 @@ An example of Skema log file can be found here: [Skema-log-files.md](Skema-log-f
 
 ### Tips
 
-If in addition, you also want to see the debug output of the Tizonia OpenMAX IL
-plugins during the execution of the test, make sure you export the following
-environment variable in the shell where the Skema suite is being run:
+#### skema's Bash completion file
+
+There is a [Bash
+completion](https://github.com/tizonia/skema/blob/master/tools/.skema-completion.bash)
+file for `skema`. This comes handy when working skema on the command-line.
+
+#### Enabling Tizonia's OpenMAX IL components log output
+
+If you need to see the debug output produced by the Tizonia OpenMAX IL plugins
+during the execution of the test, make sure you have a
+[.log4crc](https://github.com/tizonia/tizonia-openmax-il/blob/master/config/src/log4crc.in)
+file appropriately configured and located in your $HOME directory. Then you
+just need to export the following environment variable in the shell where the
+Skema suite is being run:
 
 ```
 export TIZONIA_CORE_STARTS_LOG=1
 
 ```
+
+
 
 
